@@ -86,6 +86,23 @@
   .rgn:disabled{opacity:.32;cursor:default}
   .rgn:disabled:hover{background:none;color:#c6d3ee}
   .rgn.on{background:#2b6fd6;color:#fff}
+  /* 名前で探す。該当行は黄の縁取り、それ以外は少し沈める（押せなくはしない）。
+     ↑↓/Enter で移る「いまの 1 件」は縁取りを太くする */
+  #findBox{position:relative;margin:8px 0 4px}
+  #find{box-sizing:border-box;width:100%;padding:5px 58px 5px 8px;font:inherit;font-size:12.5px;
+    color:#e8eefc;background:#0e1524;border:1px solid #2b3550;border-radius:6px;outline:none}
+  #find:focus{border-color:#5aa0ff}
+  #find::placeholder{color:#5d6f92}
+  #findN{position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    font-size:11px;color:#8fa3cc;font-variant-numeric:tabular-nums;pointer-events:none}
+  #findN.none{color:#e0886f}
+  #tree.finding .rgn:not(.hit){opacity:.45}
+  #tree.finding .rgn:disabled:not(.hit){opacity:.2}
+  .rgn.hit{box-shadow:0 0 0 1px #e8c44a inset}
+  .rgn.hit.cur{box-shadow:0 0 0 2px #ffd84d inset}
+  .rgn mark{background:none;color:#ffd84d;font-weight:600}
+  .rgn.on mark{color:#fff3b0}
+  .grp>.ghd.hit .g{color:#ffd84d}
   .sw{width:12px;height:12px;border-radius:3px;flex-shrink:0;
     box-shadow:0 0 0 1px rgba(255,255,255,.22) inset}
   /* ライセンスと注意事項の入口。右下に小さく置く。囲みは当たり判定を持たない
@@ -269,6 +286,8 @@
   body.narrow #panel{overflow-y:auto}
   body.narrow #list{max-height:76vh;font-size:14px}
   body.narrow .rgn{font-size:15px;padding:7px 6px 7px 10px}
+  /* iOS は 16px 未満の入力欄に触れると画面を拡大する */
+  body.narrow #find{font-size:16px;padding-top:7px;padding-bottom:7px}
   body.narrow #bar{display:flex}
   @media (prefers-reduced-motion:reduce){
     body.narrow #list, body.narrow #panel{transition:none}
@@ -391,6 +410,11 @@
   </div>
   <!-- 大分類の系統。2 つ持つアトラス（機能的領域）でだけ出る -->
   <div class="seg" id="grouping" style="display:none"></div>
+  <!-- 名前で探す。**選ばない**——一覧の中で該当する行を光らせ、そこまで
+       スクロールするだけ。押すかどうかは利用者が決める -->
+  <div id="findBox"><input id="find" type="search" autocomplete="off" spellcheck="false"
+    placeholder="名前で探す（例: V1, 44, 視覚）" aria-label="一覧から領域名を探す"><span
+    id="findN"></span></div>
   <div id="tree"></div>
 </div>
 
@@ -1056,6 +1080,9 @@ const ATLASES = {
   tract: { name:'トラクトグラフィー', model:'brain_tract.glb', tracts:true,
            solidOnly:true, backdrop:'macro', labelAtlas:'dkt', refSlice:true,
            backdropSkip: /-wm$|-ventricle$|-basal$|-dienceph$|-limbic_deep$/,
+           /* 半割は**背景の脳**に掛ける（トラクトは左右どちらも出したまま）。
+              線維が片側の半球のどこを通るかを、反対側の脳に遮られずに見るため */
+           halfOnBackdrop:true,
            groups:['連合線維','投射線維','交連線維','小脳','脳神経'] },
 };
 
@@ -1246,6 +1273,22 @@ let backdropAtlas = null;
 /* 背景の濃さ。**利用者が `#bdOp` で動かせる。**初期値は GHOST_OPACITY */
 let backdropOpacity = GHOST_OPACITY;
 
+/* 背景のどのメッシュを出すか。外殻だけ（backdropSkip）にしたうえで、
+   **半割はここで効かせる**（halfOnBackdrop）。左右は labels.json の side で見る。
+   正中のもの（脳幹など。side が L/R でない）は残す */
+function applyBackdropVisibility(){
+  const m = backdropAtlas && models.get(backdropAtlas);
+  if (!m) return;
+  const A = ATLASES[state.atlas] || {};
+  const skip = A.backdropSkip;
+  const half = A.halfOnBackdrop && state.mode === 'solid' ? state.half : 'both';
+  for (const [name, o] of m.meshByName) {
+    const side = labels[name] && labels[name].side;
+    o.visible = !(skip && skip.test(name))
+      && !(half !== 'both' && (side === 'L' || side === 'R') && side !== half);
+  }
+}
+
 /* 背景の濃さを当てる。0% は消す */
 function applyBackdropOpacity(){
   const m = backdropAtlas && models.get(backdropAtlas);
@@ -1280,10 +1323,9 @@ function setBackdrop(atlas){
      **ただし内側の層は落とす**（`backdropSkip`）——透かした面は重なるほど
      靄になるので、層を減らすほうが形が読める。借りるのをやめたときは、
      そのアトラスを選び直した時点で applyVisibility が出し直す。 */
-  const skip = ATLASES[state.atlas] && ATLASES[state.atlas].backdropSkip;
   m.root.visible = true;
-  for (const [name, o] of m.meshByName) o.visible = !(skip && skip.test(name));
   backdropAtlas = atlas;
+  applyBackdropVisibility();
   applyBackdropOpacity();
 }
 
@@ -1428,7 +1470,8 @@ function hiddenByControls(name){
   if (state.mode !== 'solid') return false;
   const v = labels[name];
   if (!v) return false;
-  if (state.half !== 'both' && v.side && v.side !== state.half) return true;
+  if (state.half !== 'both' && v.side && v.side !== state.half
+      && !(ATLASES[state.atlas] && ATLASES[state.atlas].halfOnBackdrop)) return true;
   /* 表示範囲。**遮っているのは隣の皮質ではなく白質と深部だった**（実測）。
      片側にしたうえで「皮質」にすると、内側面は 5%→81%、島は 0%→71% まで
      見えるようになる。透明度を使わずに済む。 */
@@ -1488,7 +1531,7 @@ document.querySelectorAll('#half button').forEach(b=>{
     if (b.dataset.h === state.half) return;
     state.half = b.dataset.h;
     document.querySelectorAll('#half button').forEach(x=>x.classList.toggle('on', x===b));
-    applyVisibility(); layoutCallouts();
+    applyVisibility(); applyBackdropVisibility(); layoutCallouts();
   };
 });
 /* 表示範囲。全部 / 皮質 / 皮質下。**白質は「全部」のときだけ出す**——大きくて
@@ -1835,6 +1878,93 @@ function buildGrouping(){
   });
 }
 
+/* ───────── 一覧を名前で探す ─────────
+   **選ばない。**該当する行に印（.hit）を付け、最初の 1 件までスクロールするだけ。
+   押すかどうかは利用者が決める。機能的領域は片側 180 行あり、目で追うと遠い。
+
+   照合する欄は 日本語（短い名前）・英語（短い名前）・base・**大分類の名前**。
+   大分類が当たったら、その分類の行は全部が該当になる（「視覚」で一次視覚野・
+   背側視覚路…の中身がまとめて光る）。大小文字と全角半角は区別しない。
+
+   ↑↓ / Enter で該当行を順に移る（いまの 1 件は .cur）。Escape は文字を消す
+   （画面全体の Escape＝選択の解除へは渡さない）。
+   一覧を作り直したら（左右・アトラスの切り替え）buildTree の末尾で掛け直す。 */
+const findEl = document.getElementById('find');
+const findN = document.getElementById('findN');
+let findHits = [];          // いま印を付けている行の領域名（一覧の順）
+let findCur = -1;
+const fold = s => String(s || '').normalize('NFKC').toLowerCase();
+const escHTML = s => String(s).replace(/[&<>"]/g, c =>
+  ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' })[c]);
+
+function findFields(name){
+  const v = labels[name] || {};
+  return [v.ja_short || v.ja, v.en_short || v.en, v.base, v.ja, v.en];
+}
+
+function applyFind(scroll){
+  const q = fold(findEl.value.trim());
+  const tree = document.getElementById('tree');
+  findHits = [];
+  for (const [g, head] of groupHead) {
+    const gHit = !!q && fold(g).includes(q);
+    let any = false;
+    for (const n of groupItems.get(g) || []) {
+      const el = itemByName.get(n);
+      if (!el) continue;
+      const hit = !!q && (gHit || findFields(n).some(f => fold(f).includes(q)));
+      el.classList.toggle('hit', hit);
+      el.classList.remove('cur');
+      /* 見えている名前の中で当たった部分に印を付ける。英語や大分類で当たった
+         ときは名前の中に該当箇所が無いので、行の縁取りだけになる */
+      const span = el.lastElementChild;
+      const v = labels[n] || {};
+      const shown = v.ja_short || v.ja || '';
+      const i = hit ? fold(shown).indexOf(q) : -1;
+      /* NFKC で長さが変わる文字（合字など）があると位置がずれる。そのときは印を諦める */
+      span.innerHTML = i >= 0 && fold(shown).length === shown.length
+        ? escHTML(shown.slice(0, i)) + '<mark>' + escHTML(shown.slice(i, i + q.length)) +
+          '</mark>' + escHTML(shown.slice(i + q.length))
+        : escHTML(shown);
+      if (hit) { findHits.push(n); any = true; }
+    }
+    head.classList.toggle('hit', gHit || any);
+  }
+  tree.classList.toggle('finding', !!q);
+  findN.textContent = q ? (findHits.length ? `${findHits.length} 件` : 'なし') : '';
+  findN.classList.toggle('none', !!q && !findHits.length);
+  findCur = -1;
+  if (scroll && findHits.length) moveFind(0);
+}
+
+/* 該当行のうち i 番目へ移る。**#tree の中だけ**をスクロールする
+   （scrollIntoView はページや一覧の外側まで動かすことがある） */
+function moveFind(i){
+  if (!findHits.length) return;
+  if (findCur >= 0) { const p = itemByName.get(findHits[findCur]); p && p.classList.remove('cur'); }
+  findCur = (i + findHits.length) % findHits.length;
+  const el = itemByName.get(findHits[findCur]);
+  if (!el) return;
+  el.classList.add('cur');
+  const tree = document.getElementById('tree');
+  const t = el.getBoundingClientRect(), b = tree.getBoundingClientRect();
+  if (t.top < b.top || t.bottom > b.bottom)
+    tree.scrollTop += t.top - b.top - (b.height - t.height) / 2;
+  findN.textContent = `${findCur + 1}/${findHits.length}`;
+}
+
+findEl.addEventListener('input', () => applyFind(true));
+findEl.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    e.stopPropagation(); e.preventDefault();
+    if (findEl.value) { findEl.value = ''; applyFind(false); } else findEl.blur();
+  } else if (e.key === 'ArrowDown' || (e.key === 'Enter' && !e.shiftKey)) {
+    e.preventDefault(); e.stopPropagation(); moveFind(findCur + 1);
+  } else if (e.key === 'ArrowUp' || (e.key === 'Enter' && e.shiftKey)) {
+    e.preventDefault(); e.stopPropagation(); moveFind(findCur - 1);
+  }
+});
+
 function buildTree(){
   const tree = document.getElementById('tree');
   tree.innerHTML = '';
@@ -1884,6 +2014,8 @@ function buildTree(){
   for (const [n, el] of itemByName) el.classList.toggle('on', sel.has(n));
   syncItemDisabled();
   syncGroupUI();
+  // 探している最中に左右やアトラスを切り替えたら、新しい一覧で探し直す
+  applyFind(true);
 }
 buildGrouping();
 buildTree();
@@ -3133,6 +3265,12 @@ window.__state = () => ({
      戻したことを数で確かめられるようにしておく。 */
   backdrop: backdropAtlas,
   backdropOpacity,
+  // 一覧の検索。印を付けた行（一覧の順）と、↑↓ で移った先
+  findHits: [...findHits],
+  findCur: findCur >= 0 ? findHits[findCur] : null,
+  // 背景で出ている外殻のメッシュ（半割で減る）
+  backdropShown: backdropAtlas && models.get(backdropAtlas)
+    ? [...models.get(backdropAtlas).meshByName].filter(([, o]) => o.visible).map(([n]) => n) : [],
   /* 背景に濃く塗った面が無いこと。繋ぐ皮質領域を一緒に出す機能を外したので、
      色が付いているのは選んだトラクトだけ（docs/archive/tract-connects.md）。 */
   backdropPainted: (() => {
