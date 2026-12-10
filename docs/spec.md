@@ -29,6 +29,7 @@ python3 -m http.server 8791
 | `assets/<面>/label_atlas_arterial.webp` | 領域色の断面（血管支配） |
 | `assets/slice_metadata.json` | 各面のスライス座標、タイルの並び、軸の向き。`atlas.labels` にアトラスごとのラベル画像 |
 | `labels.json` | 領域名の日英、大分類、色、代表スライス（`slice`。world RAS mm）、`atlas`、`side`（`"L"`/`"R"`、正中は持たない）、`ja_short`/`en_short`（左右を外した名前）、`merge`（左右で 1 つとして扱う印） |
+| `notes.json` | DKT 領域の解説（機能・臨床・ネットワーク・主な結合）。DKT の `base` 名で引く。旧ブログ版アトラス（tonkura-blog の `brain_annotations.json`）から 43 件中 40 件を移した。`bankssts`・`frontalpole`・`temporalpole` はこのアトラスに区分が無いので移していない。旧名 `Thalamus-Proper` は `Thalamus` に直した |
 | `vendor/three/` | three.js r163、無改変（MIT）。外部を読まないので回線なしで開ける |
 | `docs/spec.md` | この文書 |
 
