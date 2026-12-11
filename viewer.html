@@ -426,7 +426,7 @@
     placeholder="名前で探す（例: V1, 44, 視覚）" aria-label="一覧から領域名を探す"><span
     id="findN"></span></div>
   <div id="tree"></div>
-  <!-- 選んだ領域の解説（notes.json）。DKT のときだけ出す -->
+  <!-- 選んだ領域の解説（notes.json）。DKT と白質線維で出す -->
   <div id="desc" aria-live="polite"></div>
 </div>
 
@@ -1247,6 +1247,38 @@ let modeBeforeSolidOnly = null;  // 立体だけのアトラスへ入る前の�
 const meshCenters = new Map();   // 領域名 -> world の中心
 let modelBox = null;             // 現在のモデルの外接直方体
 
+/* モデルは頂点を整数に詰めて配っている（KHR_mesh_quantization。
+   tools/quantize_glb.py）。転送量はおよそ半分になるが、座標は「整数 × ノードの
+   拡大 + 平行移動」の形で届く。そのままだと geometry の外接球や位置が mm で
+   なくなり、札の位置や半径の計算が狂う。**読んだ直後に float へ戻し、ノードの
+   変形を頂点に焼き込んで**、量子化前と同じ形（world RAS の mm、変形なし）にする。
+   量子化していない GLB はそのまま通る。 */
+function unquantize(o){
+  const g = o.geometry;
+  if (!g) return;
+  let changed = false;
+  for (const k of Object.keys(g.attributes)) {
+    const a = g.attributes[k];
+    if (a.array instanceof Float32Array) continue;
+    const n = a.itemSize, f = new Float32Array(a.count * n);
+    for (let i = 0; i < a.count; i++) {
+      f[i*n] = a.getX(i);                       // normalized も getX が戻す
+      if (n > 1) f[i*n+1] = a.getY(i);
+      if (n > 2) f[i*n+2] = a.getZ(i);
+      if (n > 3) f[i*n+3] = a.getW(i);
+    }
+    g.setAttribute(k, new THREE.BufferAttribute(f, n));
+    changed = true;
+  }
+  o.updateMatrix();
+  if (!changed && o.matrix.equals(_ident)) return;
+  g.applyMatrix4(o.matrix);                     // 法線も正規化し直される
+  o.position.set(0, 0, 0); o.quaternion.identity(); o.scale.set(1, 1, 1);
+  o.updateMatrix();
+  g.boundingBox = null; g.boundingSphere = null;
+}
+const _ident = new THREE.Matrix4();
+
 async function ensureModel(atlas){
   const hit = models.get(atlas);
   if (hit) return hit;
@@ -1257,7 +1289,7 @@ async function ensureModel(atlas){
       if (ev.lengthComputable) setProgress(`model-${atlas}`, ev.loaded, ev.total, '読み込み中');
     });
   } catch (err) {
-    /* 7MB 前後を一度に受けるので、モバイル回線では途中で切れることがある */
+    /* 量子化しても 2〜5MB を一度に受けるので、モバイル回線では途中で切れることがある */
     fail('3D モデルを読み込めませんでした',
          `通信が途切れた可能性があります（${(err && err.message) || err}）`, true);
     throw err;
@@ -1265,6 +1297,7 @@ async function ensureModel(atlas){
   const m = { root: gltf.scene, meshByName: new Map(), mats: [] };
   const tr = !!(ATLASES[atlas] && ATLASES[atlas].tracts);
   m.root.traverse(o=>{
+    if (o.isMesh || o.isLine) unquantize(o);
     /* **白質線維だけ面ではなく線で持っている**（brainslice/streamlines.py が
        streamline をそのまま glTF の LINES で書く）。線には面が無いので陰影が
        付かない。色をそのまま出す LineBasicMaterial にして、他は面と同じに扱う
@@ -1900,27 +1933,40 @@ function syncSelUI(){
 }
 
 /* 解説の欄。最後に選んだ領域（selected）について、notes.json の内容を出す。
-   notes.json は DKT の base 名（左右をまとめた名前）で引くので、DKT 以外の
-   アトラスでは出さない。中身は文章なのでそのまま HTML に入れず必ずエスケープする。
+   notes.json は「アトラス → base 名（左右をまとめた名前）」で引く。いまあるのは
+   DKT（機能・臨床・ネットワーク・結合）と白質線維（説明・接続先）。無いアトラスでは
+   出さない。中身は文章なのでそのまま HTML に入れず必ずエスケープする。
    **関数宣言にしておく**——syncSelUI から呼ばれ、初期化の順に縛られないように */
 function renderNotes(){
   const el = document.getElementById('desc');
   if (!el) return;
   const L = selected && labels[selected];
-  const n = L && L.atlas === 'dkt' && notes[L.base];
+  const n = L && notes[L.atlas] && notes[L.atlas][L.base];
   if (!n) { el.classList.remove('on'); el.innerHTML = ''; return; }
   const esc = x => String(x).replace(/[&<>"]/g, c =>
     ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
-  const nameOf = b => {
-    for (const v of Object.values(labels))
-      if (v.atlas === 'dkt' && v.base === b) return v.ja_short || v.ja || b;
+  const nameOf = (b, atlas) => {
+    for (const v of Object.values(labels)) {
+      if (v.atlas !== atlas || v.base !== b) continue;
+      const s = v.ja_short || v.ja || b;
+      // HCP-MMP は略号なので、日本語の分類を添える（同じなら添えない）
+      return v.group && v.group !== s && atlas === 'glasser' ? `${s}（${v.group}）` : s;
+    }
     return b;
   };
   const row = (k, v) => v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : '';
-  const conn = (n.connections || []).map(nameOf).join('、');
+  const conn = (n.connections || []).map(b => nameOf(b, 'dkt')).join('、');
+  /* 線維の接続先は左右で違う。正中の線維（脳梁など）は左右を合わせて出す */
+  const R = n.regions || {};
+  const sides = L.side ? [L.side] : Object.keys(R);
+  const seen = new Set();
+  const regs = sides.flatMap(sd => R[sd] || []).filter(([b]) => !seen.has(b) && seen.add(b))
+                    .map(([b]) => nameOf(b, 'glasser')).join('、');
   el.innerHTML = `<h3>${esc(L.ja_short || L.ja || L.base)}</h3><dl>`
+    + row('説明', n.description)
     + row('機能', n.function) + row('臨床', n.clinical)
-    + row('ネットワーク', n.network) + row('主な結合', conn) + '</dl>';
+    + row('ネットワーク', n.network) + row('主な結合', conn)
+    + row('主な接続先（HCP-MMP、到達確率の高い順）', regs) + '</dl>';
   el.classList.add('on');
   el.scrollTop = 0;
 }

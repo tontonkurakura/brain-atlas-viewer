@@ -20,7 +20,7 @@ python3 -m http.server 8791
 | ファイル | 中身 |
 |---|---|
 | `viewer.html` | 本体。HTML・CSS・JS が 1 ファイルに収まっている |
-| `brain.glb` | ミクロ（DKT）のモデル。93 領域。頂点は world RAS (mm) |
+| `brain.glb` | ミクロ（DKT）のモデル。93 領域。頂点は world RAS (mm)。**どの `*.glb` も頂点を整数に詰めてある**（KHR_mesh_quantization。下の `tools/quantize_glb.py`）。mm に戻す拡大と平行移動はノードが持ち、`viewer.html` は読んだ直後に float へ戻して頂点に焼き込む |
 | `brain_macro.glb` | マクロ（大分類）のモデル。27 区分 |
 | `brain_arterial.glb` | 血管支配アトラスのモデル。32 領域。切り替えたときに読む |
 | `assets/<面>/t1_atlas.webp` | MRI 断面 256 枚を 1 枚に敷き詰めたもの。アトラス間で共有 |
@@ -29,7 +29,9 @@ python3 -m http.server 8791
 | `assets/<面>/label_atlas_arterial.webp` | 領域色の断面（血管支配） |
 | `assets/slice_metadata.json` | 各面のスライス座標、タイルの並び、軸の向き。`atlas.labels` にアトラスごとのラベル画像 |
 | `labels.json` | 領域名の日英、大分類、色、代表スライス（`slice`。world RAS mm）、`atlas`、`side`（`"L"`/`"R"`、正中は持たない）、`ja_short`/`en_short`（左右を外した名前）、`merge`（左右で 1 つとして扱う印） |
-| `notes.json` | DKT 領域の解説（機能・臨床・ネットワーク・主な結合）。DKT の `base` 名で引く。旧ブログ版アトラス（tonkura-blog の `brain_annotations.json`）から 43 件中 40 件を移した。`bankssts`・`frontalpole`・`temporalpole` はこのアトラスに区分が無いので移していない。旧名 `Thalamus-Proper` は `Thalamus` に直した |
+| `notes.json` | 選んだ領域の解説。`{アトラス: {base 名: …}}`。旧ブログ版アトラス（tonkura-blog）から移した。**`dkt`**：機能・臨床・ネットワーク・主な結合（`brain_annotations.json` の 43 件中 40 件。`bankssts`・`frontalpole`・`temporalpole` は区分が無いので移していない。`Thalamus-Proper` は `Thalamus` に直した）。**`tract`**：46 本の説明（`tract-names-ja.json`）と、25 本の左右別の接続先（HCP-MMP の区分、到達確率 50% 以上の上位 10。`tract_to_region_connectome.json`。旧名 `CStr_*`→`CS_*`、`CTh_*`→`TR_*`、`PTAT`→`PAT`、`SLF_I/II/III`→`SLF1/2/3` と読み替え、対応の無い `C_R` は外した） |
+| `tools/quantize_glb.py` | `*.glb` を量子化する（位置 int16・法線 int8・添字 uint16）。転送量がおよそ半分になる。量子化済みのものは飛ばす。モデルを作り直したら `check_alignment` を通してからかける |
+| `ref/legacy/` | 旧ブログ版アトラスの日本語資料のうち、このビューアにまだ対応するアトラスが無いもの（AAL3 166 区分の機能・症候、ブロードマン野 44 野）。**ビューアは読まない**。消える前に残しておくためのもの |
 | `vendor/three/` | three.js r163、無改変（MIT）。外部を読まないので回線なしで開ける |
 | `docs/spec.md` | この文書 |
 
@@ -262,7 +264,7 @@ radiological（画像の左が患者の右）にするとモデルと断面で�
 
 ## 3b. 起動時のロード
 
-めくりは読み込みゼロだが、起動時にはモデル（7.2MB）と断面アトラス（5.8MB）の読み込みが
+めくりは読み込みゼロだが、起動時にはモデル（マクロ 3.3MB。量子化前は 6.6MB）と断面アトラス（5.8MB）の読み込みが
 要る（localhost で実測 520ms）。
 
 * この 2 つは並行して読む。直列にすると待ち時間が足し算になる
