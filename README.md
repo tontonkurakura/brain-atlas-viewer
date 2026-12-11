@@ -1,6 +1,6 @@
 # brain-atlas-viewer
 
-3D の脳モデルを断面で切り、切り口に MRI と領域色を出す Web ビューア。5 つの
+3D の脳モデルを断面で切り、切り口に MRI と領域色を出す Web ビューア。6 つの
 アトラスを切り替えて見る。
 
 **[開く](https://tontonkurakura.github.io/brain-atlas-viewer/viewer.html)**
@@ -16,6 +16,7 @@
 | 血管支配領域 | 32 | JHU Arterial Atlas Level 1 |
 | 機能的領域 | 360 | HCP-MMP1（Glasser）。解剖 22 区分と Yeo 7 ネットワークで並べ替えられる |
 | トラクトグラフィー | 87 | HCP1065 の平均トラクト（1065 例）。streamline をそのまま線で描く |
+| AAL3 | 166 | Automated Anatomical Labelling 3（Rolls et al. 2020）。日本語の機能・症候の解説つき |
 
 ## 作り
 
@@ -48,6 +49,7 @@ neurological（画像の左が患者の左）。
 |---|---|
 | `brain_arterial.glb` / `brain_tract.glb` とその断面画像 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)（JHU Arterial Atlas と HCP1065 から継承） |
 | 標準脳の MRI と HCP 系のアトラス | [WU-Minn HCP Open Access Data Use Terms](https://www.humanconnectome.org/study/hcp-young-adult/document/wu-minn-hcp-consortium-open-access-data-use-terms)（**同じ条件でのみ再配布可**。定型の謝辞も要る） |
+| `brain_aal3.glb` とその断面画像、`ref/aal3/` | AAL3 v1。配布元に v1 のライセンスの記載が無い（v2 から GNU GPL と明記）。[LICENSE.md](LICENSE.md) を参照 |
 | `vendor/three/` | MIT |
 
 画面右下の「ライセンスと注意事項」にも同じことが書いてある。

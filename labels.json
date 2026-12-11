@@ -13517,5 +13517,3315 @@
     ],
     "atlas": "tract",
     "side": "R"
+  },
+  "AAL3-Precentral_L": {
+    "ja": "左中心前回",
+    "ja_short": "中心前回",
+    "en": "Left Precentral gyrus",
+    "en_short": "Precentral gyrus",
+    "side": "L",
+    "base": "Precentral",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      77,
+      118,
+      140
+    ],
+    "slice": {
+      "x": -38.52,
+      "y": -7.52,
+      "z": 48.81
+    }
+  },
+  "AAL3-Precentral_R": {
+    "ja": "右中心前回",
+    "ja_short": "中心前回",
+    "en": "Right Precentral gyrus",
+    "en_short": "Precentral gyrus",
+    "side": "R",
+    "base": "Precentral",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      77,
+      118,
+      140
+    ],
+    "slice": {
+      "x": 41.86,
+      "y": -9.73,
+      "z": 50.29
+    }
+  },
+  "AAL3-Frontal_Sup_2_L": {
+    "ja": "左背外側前頭前野",
+    "ja_short": "背外側前頭前野",
+    "en": "Left Superior frontal gyrus, dorsolateral (dlPFC)",
+    "en_short": "Superior frontal gyrus, dorsolateral (dlPFC)",
+    "side": "L",
+    "base": "Frontal_Sup_2",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      79,
+      175,
+      242
+    ],
+    "slice": {
+      "x": -20.09,
+      "y": 35.26,
+      "z": 34.8
+    }
+  },
+  "AAL3-Frontal_Sup_2_R": {
+    "ja": "右背外側前頭前野",
+    "ja_short": "背外側前頭前野",
+    "en": "Right Superior frontal gyrus, dorsolateral (dlPFC)",
+    "en_short": "Superior frontal gyrus, dorsolateral (dlPFC)",
+    "side": "R",
+    "base": "Frontal_Sup_2",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      79,
+      175,
+      242
+    ],
+    "slice": {
+      "x": 22.69,
+      "y": 33.05,
+      "z": 37.01
+    }
+  },
+  "AAL3-Frontal_Mid_2_L": {
+    "ja": "左中前頭回",
+    "ja_short": "中前頭回",
+    "en": "Left Middle frontal gyrus",
+    "en_short": "Middle frontal gyrus",
+    "side": "L",
+    "base": "Frontal_Mid_2",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      21,
+      121,
+      208
+    ],
+    "slice": {
+      "x": -34.84,
+      "y": 32.31,
+      "z": 29.64
+    }
+  },
+  "AAL3-Frontal_Mid_2_R": {
+    "ja": "右中前頭回",
+    "ja_short": "中前頭回",
+    "en": "Right Middle frontal gyrus",
+    "en_short": "Middle frontal gyrus",
+    "side": "R",
+    "base": "Frontal_Mid_2",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      21,
+      121,
+      208
+    ],
+    "slice": {
+      "x": 38.91,
+      "y": 32.31,
+      "z": 28.9
+    }
+  },
+  "AAL3-Frontal_Inf_Oper_L": {
+    "ja": "左下前頭回 (弁蓋部)",
+    "ja_short": "下前頭回 (弁蓋部)",
+    "en": "Left Inferior frontal gyrus, opercular part",
+    "en_short": "Inferior frontal gyrus, opercular part",
+    "side": "L",
+    "base": "Frontal_Inf_Oper",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      76,
+      124,
+      174
+    ],
+    "slice": {
+      "x": -48.11,
+      "y": 10.92,
+      "z": 17.1
+    }
+  },
+  "AAL3-Frontal_Inf_Oper_R": {
+    "ja": "右下前頭回 (弁蓋部)",
+    "ja_short": "下前頭回 (弁蓋部)",
+    "en": "Right Inferior frontal gyrus, opercular part",
+    "en_short": "Inferior frontal gyrus, opercular part",
+    "side": "R",
+    "base": "Frontal_Inf_Oper",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      76,
+      124,
+      174
+    ],
+    "slice": {
+      "x": 50.71,
+      "y": 13.13,
+      "z": 20.05
+    }
+  },
+  "AAL3-Frontal_Inf_Tri_L": {
+    "ja": "左下前頭回 (三角部)",
+    "ja_short": "下前頭回 (三角部)",
+    "en": "Left Inferior frontal gyrus, triangular part",
+    "en_short": "Inferior frontal gyrus, triangular part",
+    "side": "L",
+    "base": "Frontal_Inf_Tri",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      30,
+      78,
+      140
+    ],
+    "slice": {
+      "x": -45.16,
+      "y": 27.88,
+      "z": 11.94
+    }
+  },
+  "AAL3-Frontal_Inf_Tri_R": {
+    "ja": "右下前頭回 (三角部)",
+    "ja_short": "下前頭回 (三角部)",
+    "en": "Right Inferior frontal gyrus, triangular part",
+    "en_short": "Inferior frontal gyrus, triangular part",
+    "side": "R",
+    "base": "Frontal_Inf_Tri",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      30,
+      78,
+      140
+    ],
+    "slice": {
+      "x": 50.71,
+      "y": 27.88,
+      "z": 12.68
+    }
+  },
+  "AAL3-Frontal_Inf_Orb_2_L": {
+    "ja": "左下前頭回 (眼窩部)",
+    "ja_short": "下前頭回 (眼窩部)",
+    "en": "Left Inferior frontal gyrus, pars orbitalis",
+    "en_short": "Inferior frontal gyrus, pars orbitalis",
+    "side": "L",
+    "base": "Frontal_Inf_Orb_2",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      133,
+      175,
+      242
+    ],
+    "slice": {
+      "x": -40.74,
+      "y": 30.83,
+      "z": -8.71
+    }
+  },
+  "AAL3-Frontal_Inf_Orb_2_R": {
+    "ja": "右下前頭回 (眼窩部)",
+    "ja_short": "下前頭回 (眼窩部)",
+    "en": "Right Inferior frontal gyrus, pars orbitalis",
+    "en_short": "Inferior frontal gyrus, pars orbitalis",
+    "side": "R",
+    "base": "Frontal_Inf_Orb_2",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      133,
+      175,
+      242
+    ],
+    "slice": {
+      "x": 46.29,
+      "y": 33.05,
+      "z": -8.71
+    }
+  },
+  "AAL3-Rolandic_Oper_L": {
+    "ja": "左ローランド裂弁蓋部",
+    "ja_short": "ローランド裂弁蓋部",
+    "en": "Left Rolandic operculum",
+    "en_short": "Rolandic operculum",
+    "side": "L",
+    "base": "Rolandic_Oper",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      68,
+      114,
+      208
+    ],
+    "slice": {
+      "x": -46.64,
+      "y": -10.47,
+      "z": 11.94
+    }
+  },
+  "AAL3-Rolandic_Oper_R": {
+    "ja": "右ローランド裂弁蓋部",
+    "ja_short": "ローランド裂弁蓋部",
+    "en": "Right Rolandic operculum",
+    "en_short": "Rolandic operculum",
+    "side": "R",
+    "base": "Rolandic_Oper",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      68,
+      114,
+      208
+    ],
+    "slice": {
+      "x": 52.93,
+      "y": -8.25,
+      "z": 12.68
+    }
+  },
+  "AAL3-Supp_Motor_Area_L": {
+    "ja": "左補足運動野",
+    "ja_short": "補足運動野",
+    "en": "Left Supplementary motor area",
+    "en_short": "Supplementary motor area",
+    "side": "L",
+    "base": "Supp_Motor_Area",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      17,
+      61,
+      174
+    ],
+    "slice": {
+      "x": -5.34,
+      "y": 2.81,
+      "z": 59.88
+    }
+  },
+  "AAL3-Supp_Motor_Area_R": {
+    "ja": "右補足運動野",
+    "ja_short": "補足運動野",
+    "en": "Right Supplementary motor area",
+    "en_short": "Supplementary motor area",
+    "side": "R",
+    "base": "Supp_Motor_Area",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      17,
+      61,
+      174
+    ],
+    "slice": {
+      "x": 8.68,
+      "y": -1.62,
+      "z": 59.88
+    }
+  },
+  "AAL3-Frontal_Sup_Medial_L": {
+    "ja": "左内側上前頭回",
+    "ja_short": "内側上前頭回",
+    "en": "Left Superior frontal gyrus, medial (mSFG)",
+    "en_short": "Superior frontal gyrus, medial (mSFG)",
+    "side": "L",
+    "base": "Frontal_Sup_Medial",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      61,
+      79,
+      140
+    ],
+    "slice": {
+      "x": -4.6,
+      "y": 47.06,
+      "z": 28.9
+    }
+  },
+  "AAL3-Frontal_Sup_Medial_R": {
+    "ja": "右内側上前頭回",
+    "ja_short": "内側上前頭回",
+    "en": "Right Superior frontal gyrus, medial (mSFG)",
+    "en_short": "Superior frontal gyrus, medial (mSFG)",
+    "side": "R",
+    "base": "Frontal_Sup_Medial",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      61,
+      79,
+      140
+    ],
+    "slice": {
+      "x": 9.41,
+      "y": 49.27,
+      "z": 28.16
+    }
+  },
+  "AAL3-Frontal_Med_Orb_L": {
+    "ja": "左内側前頭眼窩野",
+    "ja_short": "内側前頭眼窩野",
+    "en": "Left Superior frontal cortex, medial orbital (mOFC) [ventromedial prefrontal cortex (vmPFC)]",
+    "en_short": "Superior frontal cortex, medial orbital (mOFC) [ventromedial prefrontal cortex (vmPFC)]",
+    "side": "L",
+    "base": "Frontal_Med_Orb",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      51,
+      85,
+      242
+    ],
+    "slice": {
+      "x": -4.6,
+      "y": 51.48,
+      "z": -9.45
+    }
+  },
+  "AAL3-Frontal_Med_Orb_R": {
+    "ja": "右内側前頭眼窩野",
+    "ja_short": "内側前頭眼窩野",
+    "en": "Right Superior frontal cortex, medial orbital (mOFC) [ventromedial prefrontal cortex (vmPFC)]",
+    "en_short": "Superior frontal cortex, medial orbital (mOFC) [ventromedial prefrontal cortex (vmPFC)]",
+    "side": "R",
+    "base": "Frontal_Med_Orb",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      51,
+      85,
+      242
+    ],
+    "slice": {
+      "x": 7.94,
+      "y": 50.01,
+      "z": -9.45
+    }
+  },
+  "AAL3-Rectus_L": {
+    "ja": "左直回",
+    "ja_short": "直回",
+    "en": "Left Gyrus rectus",
+    "en_short": "Gyrus rectus",
+    "side": "L",
+    "base": "Rectus",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      115,
+      126,
+      208
+    ],
+    "slice": {
+      "x": -5.34,
+      "y": 35.26,
+      "z": -19.77
+    }
+  },
+  "AAL3-Rectus_R": {
+    "ja": "右直回",
+    "ja_short": "直回",
+    "en": "Right Gyrus rectus",
+    "en_short": "Gyrus rectus",
+    "side": "R",
+    "base": "Rectus",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      115,
+      126,
+      208
+    ],
+    "slice": {
+      "x": 8.68,
+      "y": 33.78,
+      "z": -19.77
+    }
+  },
+  "AAL3-OFCmed_L": {
+    "ja": "左内側眼窩前頭皮質",
+    "ja_short": "内側眼窩前頭皮質",
+    "en": "Left Medial orbital gyrus",
+    "en_short": "Medial orbital gyrus",
+    "side": "L",
+    "base": "OFCmed",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      57,
+      65,
+      174
+    ],
+    "slice": {
+      "x": -13.45,
+      "y": 35.26,
+      "z": -21.99
+    }
+  },
+  "AAL3-OFCmed_R": {
+    "ja": "右内側眼窩前頭皮質",
+    "ja_short": "内側眼窩前頭皮質",
+    "en": "Right Medial orbital gyrus",
+    "en_short": "Medial orbital gyrus",
+    "side": "R",
+    "base": "OFCmed",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      57,
+      65,
+      174
+    ],
+    "slice": {
+      "x": 16.79,
+      "y": 36.73,
+      "z": -21.99
+    }
+  },
+  "AAL3-OFCant_L": {
+    "ja": "左前眼窩前頭皮質",
+    "ja_short": "前眼窩前頭皮質",
+    "en": "Left Anterior orbital gyrus",
+    "en_short": "Anterior orbital gyrus",
+    "side": "L",
+    "base": "OFCant",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      14,
+      17,
+      140
+    ],
+    "slice": {
+      "x": -24.51,
+      "y": 45.58,
+      "z": -16.82
+    }
+  },
+  "AAL3-OFCant_R": {
+    "ja": "右前眼窩前頭皮質",
+    "ja_short": "前眼窩前頭皮質",
+    "en": "Right Anterior orbital gyrus",
+    "en_short": "Anterior orbital gyrus",
+    "side": "R",
+    "base": "OFCant",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      14,
+      17,
+      140
+    ],
+    "slice": {
+      "x": 28.59,
+      "y": 47.8,
+      "z": -16.82
+    }
+  },
+  "AAL3-OFCpost_L": {
+    "ja": "左後眼窩前頭皮質",
+    "ja_short": "後眼窩前頭皮質",
+    "en": "Left Posterior orbital gyrus",
+    "en_short": "Posterior orbital gyrus",
+    "side": "L",
+    "base": "OFCpost",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      110,
+      106,
+      242
+    ],
+    "slice": {
+      "x": -28.2,
+      "y": 22.72,
+      "z": -19.77
+    }
+  },
+  "AAL3-OFCpost_R": {
+    "ja": "右後眼窩前頭皮質",
+    "ja_short": "後眼窩前頭皮質",
+    "en": "Right Posterior orbital gyrus",
+    "en_short": "Posterior orbital gyrus",
+    "side": "R",
+    "base": "OFCpost",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      110,
+      106,
+      242
+    ],
+    "slice": {
+      "x": 33.75,
+      "y": 24.93,
+      "z": -19.77
+    }
+  },
+  "AAL3-OFClat_L": {
+    "ja": "左外側眼窩前頭皮質",
+    "ja_short": "外側眼窩前頭皮質",
+    "en": "Left Lateral orbital gyrus",
+    "en_short": "Lateral orbital gyrus",
+    "side": "L",
+    "base": "OFClat",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      57,
+      44,
+      208
+    ],
+    "slice": {
+      "x": -42.21,
+      "y": 39.68,
+      "z": -15.35
+    }
+  },
+  "AAL3-OFClat_R": {
+    "ja": "右外側眼窩前頭皮質",
+    "ja_short": "外側眼窩前頭皮質",
+    "en": "Right Lateral orbital gyrus",
+    "en_short": "Lateral orbital gyrus",
+    "side": "R",
+    "base": "OFClat",
+    "atlas": "aal3",
+    "group": "前頭葉",
+    "color": [
+      57,
+      44,
+      208
+    ],
+    "slice": {
+      "x": 48.5,
+      "y": 36.0,
+      "z": -16.82
+    }
+  },
+  "AAL3-Postcentral_L": {
+    "ja": "左中心後回",
+    "ja_short": "中心後回",
+    "en": "Left Postcentral gyrus",
+    "en_short": "Postcentral gyrus",
+    "side": "L",
+    "base": "Postcentral",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      140,
+      111,
+      77
+    ],
+    "slice": {
+      "x": -42.21,
+      "y": -24.48,
+      "z": 46.6
+    }
+  },
+  "AAL3-Postcentral_R": {
+    "ja": "右中心後回",
+    "ja_short": "中心後回",
+    "en": "Right Postcentral gyrus",
+    "en_short": "Postcentral gyrus",
+    "side": "R",
+    "base": "Postcentral",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      140,
+      111,
+      77
+    ],
+    "slice": {
+      "x": 41.86,
+      "y": -27.43,
+      "z": 51.03
+    }
+  },
+  "AAL3-Parietal_Sup_L": {
+    "ja": "左上頭頂小葉",
+    "ja_short": "上頭頂小葉",
+    "en": "Left Superior parietal gyrus",
+    "en_short": "Superior parietal gyrus",
+    "side": "L",
+    "base": "Parietal_Sup",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      242,
+      187,
+      79
+    ],
+    "slice": {
+      "x": -23.04,
+      "y": -61.35,
+      "z": 56.93
+    }
+  },
+  "AAL3-Parietal_Sup_R": {
+    "ja": "右上頭頂小葉",
+    "ja_short": "上頭頂小葉",
+    "en": "Right Superior parietal gyrus",
+    "en_short": "Superior parietal gyrus",
+    "side": "R",
+    "base": "Parietal_Sup",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      242,
+      187,
+      79
+    ],
+    "slice": {
+      "x": 26.38,
+      "y": -60.62,
+      "z": 59.88
+    }
+  },
+  "AAL3-Parietal_Inf_L": {
+    "ja": "左下頭頂小葉",
+    "ja_short": "下頭頂小葉",
+    "en": "Left Inferior parietal lobule, excluding supramarginal gyrus and angular gyri",
+    "en_short": "Inferior parietal lobule, excluding supramarginal gyrus and angular gyri",
+    "side": "L",
+    "base": "Parietal_Inf",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      208,
+      167,
+      21
+    ],
+    "slice": {
+      "x": -42.95,
+      "y": -47.34,
+      "z": 45.13
+    }
+  },
+  "AAL3-Parietal_Inf_R": {
+    "ja": "右下頭頂小葉",
+    "ja_short": "下頭頂小葉",
+    "en": "Right Inferior parietal lobule, excluding supramarginal gyrus and angular gyri",
+    "en_short": "Inferior parietal lobule, excluding supramarginal gyrus and angular gyri",
+    "side": "R",
+    "base": "Parietal_Inf",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      208,
+      167,
+      21
+    ],
+    "slice": {
+      "x": 47.03,
+      "y": -48.08,
+      "z": 48.08
+    }
+  },
+  "AAL3-SupraMarginal_L": {
+    "ja": "左縁上回",
+    "ja_short": "縁上回",
+    "en": "Left Supramarginal gyrus",
+    "en_short": "Supramarginal gyrus",
+    "side": "L",
+    "base": "SupraMarginal",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      174,
+      164,
+      76
+    ],
+    "slice": {
+      "x": -55.49,
+      "y": -35.54,
+      "z": 28.9
+    }
+  },
+  "AAL3-SupraMarginal_R": {
+    "ja": "右縁上回",
+    "ja_short": "縁上回",
+    "en": "Right Supramarginal gyrus",
+    "en_short": "Supramarginal gyrus",
+    "side": "R",
+    "base": "SupraMarginal",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      174,
+      164,
+      76
+    ],
+    "slice": {
+      "x": 58.09,
+      "y": -33.33,
+      "z": 32.59
+    }
+  },
+  "AAL3-Angular_L": {
+    "ja": "左角回",
+    "ja_short": "角回",
+    "en": "Left Angular gyrus",
+    "en_short": "Angular gyrus",
+    "side": "L",
+    "base": "Angular",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      138,
+      140,
+      30
+    ],
+    "slice": {
+      "x": -43.69,
+      "y": -62.83,
+      "z": 34.06
+    }
+  },
+  "AAL3-Angular_R": {
+    "ja": "右角回",
+    "ja_short": "角回",
+    "en": "Right Angular gyrus",
+    "en_short": "Angular gyrus",
+    "side": "R",
+    "base": "Angular",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      138,
+      140,
+      30
+    ],
+    "slice": {
+      "x": 45.55,
+      "y": -61.35,
+      "z": 37.01
+    }
+  },
+  "AAL3-Precuneus_L": {
+    "ja": "左楔前部",
+    "ja_short": "楔前部",
+    "en": "Left Precuneus",
+    "en_short": "Precuneus",
+    "side": "L",
+    "base": "Precuneus",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      227,
+      242,
+      133
+    ],
+    "slice": {
+      "x": -6.81,
+      "y": -57.67,
+      "z": 45.86
+    }
+  },
+  "AAL3-Precuneus_R": {
+    "ja": "右楔前部",
+    "ja_short": "楔前部",
+    "en": "Right Precuneus",
+    "en_short": "Precuneus",
+    "side": "R",
+    "base": "Precuneus",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      227,
+      242,
+      133
+    ],
+    "slice": {
+      "x": 10.15,
+      "y": -57.67,
+      "z": 41.44
+    }
+  },
+  "AAL3-Paracentral_Lobule_L": {
+    "ja": "左中心傍小葉",
+    "ja_short": "中心傍小葉",
+    "en": "Left Paracentral lobule",
+    "en_short": "Paracentral lobule",
+    "side": "L",
+    "base": "Paracentral_Lobule",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      172,
+      208,
+      68
+    ],
+    "slice": {
+      "x": -7.55,
+      "y": -27.43,
+      "z": 67.99
+    }
+  },
+  "AAL3-Paracentral_Lobule_R": {
+    "ja": "右中心傍小葉",
+    "ja_short": "中心傍小葉",
+    "en": "Right Paracentral lobule",
+    "en_short": "Paracentral lobule",
+    "side": "R",
+    "base": "Paracentral_Lobule",
+    "atlas": "aal3",
+    "group": "頭頂葉",
+    "color": [
+      172,
+      208,
+      68
+    ],
+    "slice": {
+      "x": 7.94,
+      "y": -33.33,
+      "z": 65.78
+    }
+  },
+  "AAL3-Fusiform_L": {
+    "ja": "左紡錘状回",
+    "ja_short": "紡錘状回",
+    "en": "Left Fusiform gyrus",
+    "en_short": "Fusiform gyrus",
+    "side": "L",
+    "base": "Fusiform",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      101,
+      140,
+      77
+    ],
+    "slice": {
+      "x": -31.15,
+      "y": -42.18,
+      "z": -21.99
+    }
+  },
+  "AAL3-Fusiform_R": {
+    "ja": "右紡錘状回",
+    "ja_short": "紡錘状回",
+    "en": "Right Fusiform gyrus",
+    "en_short": "Fusiform gyrus",
+    "side": "R",
+    "base": "Fusiform",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      101,
+      140,
+      77
+    ],
+    "slice": {
+      "x": 34.49,
+      "y": -40.7,
+      "z": -21.99
+    }
+  },
+  "AAL3-Heschl_L": {
+    "ja": "左ヘシュル回（横側頭回）",
+    "ja_short": "ヘシュル回（横側頭回）",
+    "en": "Left Heschl's gyrus (transverse temporal gyrus)",
+    "en_short": "Heschl's gyrus (transverse temporal gyrus)",
+    "side": "L",
+    "base": "Heschl",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      121,
+      242,
+      79
+    ],
+    "slice": {
+      "x": -42.21,
+      "y": -20.05,
+      "z": 8.25
+    }
+  },
+  "AAL3-Heschl_R": {
+    "ja": "右ヘシュル回（横側頭回）",
+    "ja_short": "ヘシュル回（横側頭回）",
+    "en": "Right Heschl's gyrus (transverse temporal gyrus)",
+    "en_short": "Heschl's gyrus (transverse temporal gyrus)",
+    "side": "R",
+    "base": "Heschl",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      121,
+      242,
+      79
+    ],
+    "slice": {
+      "x": 46.29,
+      "y": -18.58,
+      "z": 8.25
+    }
+  },
+  "AAL3-Temporal_Sup_L": {
+    "ja": "左上側頭回",
+    "ja_short": "上側頭回",
+    "en": "Left Superior temporal gyrus",
+    "en_short": "Superior temporal gyrus",
+    "side": "L",
+    "base": "Temporal_Sup",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      47,
+      208,
+      21
+    ],
+    "slice": {
+      "x": -52.54,
+      "y": -22.27,
+      "z": 5.3
+    }
+  },
+  "AAL3-Temporal_Sup_R": {
+    "ja": "右上側頭回",
+    "ja_short": "上側頭回",
+    "en": "Right Superior temporal gyrus",
+    "en_short": "Superior temporal gyrus",
+    "side": "R",
+    "base": "Temporal_Sup",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      47,
+      208,
+      21
+    ],
+    "slice": {
+      "x": 58.09,
+      "y": -23.74,
+      "z": 5.3
+    }
+  },
+  "AAL3-Temporal_Pole_Sup_L": {
+    "ja": "左側頭極(上側頭回)",
+    "ja_short": "側頭極(上側頭回)",
+    "en": "Left Temporal pole (superior temporal gyrus)",
+    "en_short": "Temporal pole (superior temporal gyrus)",
+    "side": "L",
+    "base": "Temporal_Pole_Sup",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      78,
+      174,
+      76
+    ],
+    "slice": {
+      "x": -39.26,
+      "y": 13.13,
+      "z": -21.99
+    }
+  },
+  "AAL3-Temporal_Pole_Sup_R": {
+    "ja": "右側頭極(上側頭回)",
+    "ja_short": "側頭極(上側頭回)",
+    "en": "Right Temporal pole (superior temporal gyrus)",
+    "en_short": "Temporal pole (superior temporal gyrus)",
+    "side": "R",
+    "base": "Temporal_Pole_Sup",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      78,
+      174,
+      76
+    ],
+    "slice": {
+      "x": 48.5,
+      "y": 13.13,
+      "z": -18.3
+    }
+  },
+  "AAL3-Temporal_Mid_L": {
+    "ja": "左中側頭回",
+    "ja_short": "中側頭回",
+    "en": "Left Middle temporal gyrus",
+    "en_short": "Middle temporal gyrus",
+    "side": "L",
+    "base": "Temporal_Mid",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      30,
+      140,
+      41
+    ],
+    "slice": {
+      "x": -55.49,
+      "y": -35.54,
+      "z": -4.29
+    }
+  },
+  "AAL3-Temporal_Mid_R": {
+    "ja": "右中側頭回",
+    "ja_short": "中側頭回",
+    "en": "Right Middle temporal gyrus",
+    "en_short": "Middle temporal gyrus",
+    "side": "R",
+    "base": "Temporal_Mid",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      30,
+      140,
+      41
+    ],
+    "slice": {
+      "x": 57.35,
+      "y": -39.23,
+      "z": -3.55
+    }
+  },
+  "AAL3-Temporal_Pole_Mid_L": {
+    "ja": "左側頭極(中側頭回)",
+    "ja_short": "側頭極(中側頭回)",
+    "en": "Left Temporal pole (middle temporal gyrus)",
+    "en_short": "Temporal pole (middle temporal gyrus)",
+    "side": "L",
+    "base": "Temporal_Pole_Mid",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      133,
+      242,
+      157
+    ],
+    "slice": {
+      "x": -36.31,
+      "y": 13.13,
+      "z": -36.0
+    }
+  },
+  "AAL3-Temporal_Pole_Mid_R": {
+    "ja": "右側頭極(中側頭回)",
+    "ja_short": "側頭極(中側頭回)",
+    "en": "Right Temporal pole (middle temporal gyrus)",
+    "en_short": "Temporal pole (middle temporal gyrus)",
+    "side": "R",
+    "base": "Temporal_Pole_Mid",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      133,
+      242,
+      157
+    ],
+    "slice": {
+      "x": 44.81,
+      "y": 13.13,
+      "z": -33.79
+    }
+  },
+  "AAL3-Temporal_Inf_L": {
+    "ja": "左下側頭回",
+    "ja_short": "下側頭回",
+    "en": "Left Inferior temporal gyrus",
+    "en_short": "Inferior temporal gyrus",
+    "side": "L",
+    "base": "Temporal_Inf",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      68,
+      208,
+      115
+    ],
+    "slice": {
+      "x": -49.59,
+      "y": -29.64,
+      "z": -24.94
+    }
+  },
+  "AAL3-Temporal_Inf_R": {
+    "ja": "右下側頭回",
+    "ja_short": "下側頭回",
+    "en": "Right Inferior temporal gyrus",
+    "en_short": "Inferior temporal gyrus",
+    "side": "R",
+    "base": "Temporal_Inf",
+    "atlas": "aal3",
+    "group": "側頭葉",
+    "color": [
+      68,
+      208,
+      115
+    ],
+    "slice": {
+      "x": 53.66,
+      "y": -32.59,
+      "z": -24.2
+    }
+  },
+  "AAL3-Calcarine_L": {
+    "ja": "左鳥距溝",
+    "ja_short": "鳥距溝",
+    "en": "Left Calcarine fissure and surrounding cortex (primary visual cortex)",
+    "en_short": "Calcarine fissure and surrounding cortex (primary visual cortex)",
+    "side": "L",
+    "base": "Calcarine",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      105,
+      77,
+      140
+    ],
+    "slice": {
+      "x": -6.81,
+      "y": -80.53,
+      "z": 4.56
+    }
+  },
+  "AAL3-Calcarine_R": {
+    "ja": "右鳥距溝",
+    "ja_short": "鳥距溝",
+    "en": "Right Calcarine fissure and surrounding cortex (primary visual cortex)",
+    "en_short": "Calcarine fissure and surrounding cortex (primary visual cortex)",
+    "side": "R",
+    "base": "Calcarine",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      105,
+      77,
+      140
+    ],
+    "slice": {
+      "x": 16.05,
+      "y": -75.37,
+      "z": 7.51
+    }
+  },
+  "AAL3-Cuneus_L": {
+    "ja": "左楔部",
+    "ja_short": "楔部",
+    "en": "Left Cuneus",
+    "en_short": "Cuneus",
+    "side": "L",
+    "base": "Cuneus",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      174,
+      79,
+      242
+    ],
+    "slice": {
+      "x": -6.07,
+      "y": -82.0,
+      "z": 25.21
+    }
+  },
+  "AAL3-Cuneus_R": {
+    "ja": "右楔部",
+    "ja_short": "楔部",
+    "en": "Right Cuneus",
+    "en_short": "Cuneus",
+    "side": "R",
+    "base": "Cuneus",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      174,
+      79,
+      242
+    ],
+    "slice": {
+      "x": 13.84,
+      "y": -81.27,
+      "z": 25.95
+    }
+  },
+  "AAL3-Lingual_L": {
+    "ja": "左舌状回",
+    "ja_short": "舌状回",
+    "en": "Left Lingual gyrus",
+    "en_short": "Lingual gyrus",
+    "side": "L",
+    "base": "Lingual",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      157,
+      21,
+      208
+    ],
+    "slice": {
+      "x": -14.19,
+      "y": -69.47,
+      "z": -6.5
+    }
+  },
+  "AAL3-Lingual_R": {
+    "ja": "右舌状回",
+    "ja_short": "舌状回",
+    "en": "Right Lingual gyrus",
+    "en_short": "Lingual gyrus",
+    "side": "R",
+    "base": "Lingual",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      157,
+      21,
+      208
+    ],
+    "slice": {
+      "x": 16.79,
+      "y": -68.73,
+      "z": -5.76
+    }
+  },
+  "AAL3-Occipital_Sup_L": {
+    "ja": "左上後頭回",
+    "ja_short": "上後頭回",
+    "en": "Left Superior occipital gyrus",
+    "en_short": "Superior occipital gyrus",
+    "side": "L",
+    "base": "Occipital_Sup",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      162,
+      76,
+      174
+    ],
+    "slice": {
+      "x": -16.4,
+      "y": -86.43,
+      "z": 25.95
+    }
+  },
+  "AAL3-Occipital_Sup_R": {
+    "ja": "右上後頭回",
+    "ja_short": "上後頭回",
+    "en": "Right Superior occipital gyrus",
+    "en_short": "Superior occipital gyrus",
+    "side": "R",
+    "base": "Occipital_Sup",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      162,
+      76,
+      174
+    ],
+    "slice": {
+      "x": 24.16,
+      "y": -82.74,
+      "z": 28.9
+    }
+  },
+  "AAL3-Occipital_Mid_L": {
+    "ja": "左中後頭回",
+    "ja_short": "中後頭回",
+    "en": "Left Middle occipital gyrus",
+    "en_short": "Middle occipital gyrus",
+    "side": "L",
+    "base": "Occipital_Mid",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      140,
+      30,
+      138
+    ],
+    "slice": {
+      "x": -31.89,
+      "y": -82.74,
+      "z": 14.15
+    }
+  },
+  "AAL3-Occipital_Mid_R": {
+    "ja": "右中後頭回",
+    "ja_short": "中後頭回",
+    "en": "Right Middle occipital gyrus",
+    "en_short": "Middle occipital gyrus",
+    "side": "R",
+    "base": "Occipital_Mid",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      140,
+      30,
+      138
+    ],
+    "slice": {
+      "x": 37.44,
+      "y": -81.27,
+      "z": 17.84
+    }
+  },
+  "AAL3-Occipital_Inf_L": {
+    "ja": "左下後頭回",
+    "ja_short": "下後頭回",
+    "en": "Left Inferior occipital gyrus",
+    "en_short": "Inferior occipital gyrus",
+    "side": "L",
+    "base": "Occipital_Inf",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      242,
+      133,
+      225
+    ],
+    "slice": {
+      "x": -35.57,
+      "y": -79.79,
+      "z": -9.45
+    }
+  },
+  "AAL3-Occipital_Inf_R": {
+    "ja": "右下後頭回",
+    "ja_short": "下後頭回",
+    "en": "Right Inferior occipital gyrus",
+    "en_short": "Inferior occipital gyrus",
+    "side": "R",
+    "base": "Occipital_Inf",
+    "atlas": "aal3",
+    "group": "後頭葉",
+    "color": [
+      242,
+      133,
+      225
+    ],
+    "slice": {
+      "x": 38.18,
+      "y": -83.48,
+      "z": -9.45
+    }
+  },
+  "AAL3-Insula_L": {
+    "ja": "左島皮質",
+    "ja_short": "島皮質",
+    "en": "Left Insula",
+    "en_short": "Insula",
+    "side": "L",
+    "base": "Insula",
+    "atlas": "aal3",
+    "group": "島皮質",
+    "color": [
+      77,
+      140,
+      106
+    ],
+    "slice": {
+      "x": -34.84,
+      "y": 5.02,
+      "z": 1.61
+    }
+  },
+  "AAL3-Insula_R": {
+    "ja": "右島皮質",
+    "ja_short": "島皮質",
+    "en": "Right Insula",
+    "en_short": "Insula",
+    "side": "R",
+    "base": "Insula",
+    "atlas": "aal3",
+    "group": "島皮質",
+    "color": [
+      77,
+      140,
+      106
+    ],
+    "slice": {
+      "x": 39.65,
+      "y": 4.28,
+      "z": 0.14
+    }
+  },
+  "AAL3-Olfactory_L": {
+    "ja": "左嗅皮質",
+    "ja_short": "嗅皮質",
+    "en": "Left Olfactory cortex",
+    "en_short": "Olfactory cortex",
+    "side": "L",
+    "base": "Olfactory",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      140,
+      77,
+      119
+    ],
+    "slice": {
+      "x": -6.07,
+      "y": 13.87,
+      "z": -12.4
+    }
+  },
+  "AAL3-Olfactory_R": {
+    "ja": "右嗅皮質",
+    "ja_short": "嗅皮質",
+    "en": "Right Olfactory cortex",
+    "en_short": "Olfactory cortex",
+    "side": "R",
+    "base": "Olfactory",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      140,
+      77,
+      119
+    ],
+    "slice": {
+      "x": 9.41,
+      "y": 13.87,
+      "z": -13.14
+    }
+  },
+  "AAL3-Cingulate_Mid_L": {
+    "ja": "左中帯状回",
+    "ja_short": "中帯状回",
+    "en": "Left Middle cingulate & paracingulate gyri",
+    "en_short": "Middle cingulate & paracingulate gyri",
+    "side": "L",
+    "base": "Cingulate_Mid",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      242,
+      79,
+      172
+    ],
+    "slice": {
+      "x": -5.34,
+      "y": -16.37,
+      "z": 39.96
+    }
+  },
+  "AAL3-Cingulate_Mid_R": {
+    "ja": "右中帯状回",
+    "ja_short": "中帯状回",
+    "en": "Right Middle cingulate & paracingulate gyri",
+    "en_short": "Middle cingulate & paracingulate gyri",
+    "side": "R",
+    "base": "Cingulate_Mid",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      242,
+      79,
+      172
+    ],
+    "slice": {
+      "x": 7.94,
+      "y": -10.47,
+      "z": 37.75
+    }
+  },
+  "AAL3-Cingulate_Post_L": {
+    "ja": "左後帯状回",
+    "ja_short": "後帯状回",
+    "en": "Left Posterior cingulate cortex (PCC)",
+    "en_short": "Posterior cingulate cortex (PCC)",
+    "side": "L",
+    "base": "Cingulate_Post",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      208,
+      21,
+      111
+    ],
+    "slice": {
+      "x": -4.6,
+      "y": -45.13,
+      "z": 22.26
+    }
+  },
+  "AAL3-Cingulate_Post_R": {
+    "ja": "右後帯状回",
+    "ja_short": "後帯状回",
+    "en": "Right Posterior cingulate cortex (PCC)",
+    "en_short": "Posterior cingulate cortex (PCC)",
+    "side": "R",
+    "base": "Cingulate_Post",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      208,
+      21,
+      111
+    ],
+    "slice": {
+      "x": 7.94,
+      "y": -43.65,
+      "z": 20.05
+    }
+  },
+  "AAL3-Hippocampus_L": {
+    "ja": "左海馬",
+    "ja_short": "海馬",
+    "en": "Left Hippocampus",
+    "en_short": "Hippocampus",
+    "side": "L",
+    "base": "Hippocampus",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      174,
+      76,
+      114
+    ],
+    "slice": {
+      "x": -24.51,
+      "y": -22.27,
+      "z": -11.66
+    }
+  },
+  "AAL3-Hippocampus_R": {
+    "ja": "右海馬",
+    "ja_short": "海馬",
+    "en": "Right Hippocampus",
+    "en_short": "Hippocampus",
+    "side": "R",
+    "base": "Hippocampus",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      174,
+      76,
+      114
+    ],
+    "slice": {
+      "x": 29.33,
+      "y": -21.53,
+      "z": -12.4
+    }
+  },
+  "AAL3-ParaHippocampal_L": {
+    "ja": "左傍海馬回",
+    "ja_short": "傍海馬回",
+    "en": "Left Parahippocampal gyrus",
+    "en_short": "Parahippocampal gyrus",
+    "side": "L",
+    "base": "ParaHippocampal",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      140,
+      30,
+      63
+    ],
+    "slice": {
+      "x": -20.09,
+      "y": -17.84,
+      "z": -21.99
+    }
+  },
+  "AAL3-ParaHippocampal_R": {
+    "ja": "右傍海馬回",
+    "ja_short": "傍海馬回",
+    "en": "Right Parahippocampal gyrus",
+    "en_short": "Parahippocampal gyrus",
+    "side": "R",
+    "base": "ParaHippocampal",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      140,
+      30,
+      63
+    ],
+    "slice": {
+      "x": 24.9,
+      "y": -17.1,
+      "z": -21.99
+    }
+  },
+  "AAL3-Amygdala_L": {
+    "ja": "左扁桃体",
+    "ja_short": "扁桃体",
+    "en": "Left Amygdala",
+    "en_short": "Amygdala",
+    "side": "L",
+    "base": "Amygdala",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      242,
+      133,
+      156
+    ],
+    "slice": {
+      "x": -23.04,
+      "y": -2.35,
+      "z": -19.04
+    }
+  },
+  "AAL3-Amygdala_R": {
+    "ja": "右扁桃体",
+    "ja_short": "扁桃体",
+    "en": "Right Amygdala",
+    "en_short": "Amygdala",
+    "side": "R",
+    "base": "Amygdala",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      242,
+      133,
+      156
+    ],
+    "slice": {
+      "x": 27.85,
+      "y": -0.88,
+      "z": -19.04
+    }
+  },
+  "AAL3-ACC_sub_L": {
+    "ja": "左前帯状皮質 (膝下部)",
+    "ja_short": "前帯状皮質 (膝下部)",
+    "en": "Left Anterior cingulate cortex, subgenual",
+    "en_short": "Anterior cingulate cortex, subgenual",
+    "side": "L",
+    "base": "ACC_sub",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      208,
+      68,
+      85
+    ],
+    "slice": {
+      "x": -3.86,
+      "y": 30.1,
+      "z": -5.76
+    }
+  },
+  "AAL3-ACC_sub_R": {
+    "ja": "右前帯状皮質 (膝下部)",
+    "ja_short": "前帯状皮質 (膝下部)",
+    "en": "Right Anterior cingulate cortex, subgenual",
+    "en_short": "Anterior cingulate cortex, subgenual",
+    "side": "R",
+    "base": "ACC_sub",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      208,
+      68,
+      85
+    ],
+    "slice": {
+      "x": 6.46,
+      "y": 30.83,
+      "z": -5.02
+    }
+  },
+  "AAL3-ACC_pre_L": {
+    "ja": "左前帯状皮質 (膝前部)",
+    "ja_short": "前帯状皮質 (膝前部)",
+    "en": "Left Anterior cingulate cortex, pregeminal (pgACC)",
+    "en_short": "Anterior cingulate cortex, pregeminal (pgACC)",
+    "side": "L",
+    "base": "ACC_pre",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      174,
+      17,
+      22
+    ],
+    "slice": {
+      "x": -4.6,
+      "y": 43.37,
+      "z": 6.78
+    }
+  },
+  "AAL3-ACC_pre_R": {
+    "ja": "右前帯状皮質 (膝前部)",
+    "ja_short": "前帯状皮質 (膝前部)",
+    "en": "Right Anterior cingulate cortex, pregeminal (pgACC)",
+    "en_short": "Anterior cingulate cortex, pregeminal (pgACC)",
+    "side": "R",
+    "base": "ACC_pre",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      174,
+      17,
+      22
+    ],
+    "slice": {
+      "x": 9.41,
+      "y": 42.63,
+      "z": 12.68
+    }
+  },
+  "AAL3-ACC_sup_L": {
+    "ja": "左前帯状皮質 (背側)",
+    "ja_short": "前帯状皮質 (背側)",
+    "en": "Left Anterior cingulate cortex, dorsal (dACC)",
+    "en_short": "Anterior cingulate cortex, dorsal (dACC)",
+    "side": "L",
+    "base": "ACC_sup",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      140,
+      66,
+      61
+    ],
+    "slice": {
+      "x": -3.12,
+      "y": 24.2,
+      "z": 23.0
+    }
+  },
+  "AAL3-ACC_sup_R": {
+    "ja": "右前帯状皮質 (背側)",
+    "ja_short": "前帯状皮質 (背側)",
+    "en": "Right Anterior cingulate cortex, dorsal (dACC)",
+    "en_short": "Anterior cingulate cortex, dorsal (dACC)",
+    "side": "R",
+    "base": "ACC_sup",
+    "atlas": "aal3",
+    "group": "大脳辺縁系",
+    "color": [
+      140,
+      66,
+      61
+    ],
+    "slice": {
+      "x": 8.68,
+      "y": 27.15,
+      "z": 20.79
+    }
+  },
+  "AAL3-Caudate_L": {
+    "ja": "左尾状核",
+    "ja_short": "尾状核",
+    "en": "Left Caudate nucleus",
+    "en_short": "Caudate nucleus",
+    "side": "L",
+    "base": "Caudate",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      140,
+      77,
+      77
+    ],
+    "slice": {
+      "x": -11.97,
+      "y": 8.71,
+      "z": 10.46
+    }
+  },
+  "AAL3-Caudate_R": {
+    "ja": "右尾状核",
+    "ja_short": "尾状核",
+    "en": "Right Caudate nucleus",
+    "en_short": "Caudate nucleus",
+    "side": "R",
+    "base": "Caudate",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      140,
+      77,
+      77
+    ],
+    "slice": {
+      "x": 16.05,
+      "y": 10.18,
+      "z": 10.46
+    }
+  },
+  "AAL3-Putamen_L": {
+    "ja": "左被殻",
+    "ja_short": "被殻",
+    "en": "Left Lenticular nucleus, Putamen",
+    "en_short": "Lenticular nucleus, Putamen",
+    "side": "L",
+    "base": "Putamen",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      242,
+      118,
+      79
+    ],
+    "slice": {
+      "x": -23.77,
+      "y": 2.07,
+      "z": 0.88
+    }
+  },
+  "AAL3-Putamen_R": {
+    "ja": "右被殻",
+    "ja_short": "被殻",
+    "en": "Right Lenticular nucleus, Putamen",
+    "en_short": "Lenticular nucleus, Putamen",
+    "side": "R",
+    "base": "Putamen",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      242,
+      118,
+      79
+    ],
+    "slice": {
+      "x": 27.85,
+      "y": 2.81,
+      "z": 0.88
+    }
+  },
+  "AAL3-Pallidum_L": {
+    "ja": "左淡蒼球",
+    "ja_short": "淡蒼球",
+    "en": "Left Lenticular nucleus, Globus pallidus",
+    "en_short": "Lenticular nucleus, Globus pallidus",
+    "side": "L",
+    "base": "Pallidum",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      208,
+      111,
+      21
+    ],
+    "slice": {
+      "x": -17.14,
+      "y": -1.62,
+      "z": -1.34
+    }
+  },
+  "AAL3-Pallidum_R": {
+    "ja": "右淡蒼球",
+    "ja_short": "淡蒼球",
+    "en": "Right Lenticular nucleus, Globus pallidus",
+    "en_short": "Lenticular nucleus, Globus pallidus",
+    "side": "R",
+    "base": "Pallidum",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      208,
+      111,
+      21
+    ],
+    "slice": {
+      "x": 21.21,
+      "y": -1.62,
+      "z": -1.34
+    }
+  },
+  "AAL3-N_Acc_L": {
+    "ja": "左側坐核",
+    "ja_short": "側坐核",
+    "en": "Left Nucleus accumbens",
+    "en_short": "Nucleus accumbens",
+    "side": "L",
+    "base": "N_Acc",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      174,
+      147,
+      76
+    ],
+    "slice": {
+      "x": -7.55,
+      "y": 12.4,
+      "z": -7.97
+    }
+  },
+  "AAL3-N_Acc_R": {
+    "ja": "右側坐核",
+    "ja_short": "側坐核",
+    "en": "Right Nucleus accumbens",
+    "en_short": "Nucleus accumbens",
+    "side": "R",
+    "base": "N_Acc",
+    "atlas": "aal3",
+    "group": "大脳基底核",
+    "color": [
+      174,
+      147,
+      76
+    ],
+    "slice": {
+      "x": 10.15,
+      "y": 12.4,
+      "z": -7.24
+    }
+  },
+  "AAL3-Thal_AV_L": {
+    "ja": "左視床前核",
+    "ja_short": "視床前核",
+    "en": "Left Thalamus, anteroventral nucleus",
+    "en_short": "Thalamus, anteroventral nucleus",
+    "side": "L",
+    "base": "Thal_AV",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      77,
+      140,
+      129
+    ],
+    "slice": {
+      "x": -6.07,
+      "y": -6.78,
+      "z": 8.25
+    }
+  },
+  "AAL3-Thal_AV_R": {
+    "ja": "右視床前核",
+    "ja_short": "視床前核",
+    "en": "Right Thalamus, anteroventral nucleus",
+    "en_short": "Thalamus, anteroventral nucleus",
+    "side": "R",
+    "base": "Thal_AV",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      77,
+      140,
+      129
+    ],
+    "slice": {
+      "x": 5.73,
+      "y": -5.3,
+      "z": 7.51
+    }
+  },
+  "AAL3-Thal_LP_L": {
+    "ja": "左視床後外側核",
+    "ja_short": "視床後外側核",
+    "en": "Left Thalamus, lateral posterior nucleus",
+    "en_short": "Thalamus, lateral posterior nucleus",
+    "side": "L",
+    "base": "Thal_LP",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      79,
+      242,
+      221
+    ],
+    "slice": {
+      "x": -9.76,
+      "y": -17.1,
+      "z": 14.89
+    }
+  },
+  "AAL3-Thal_LP_R": {
+    "ja": "右視床後外側核",
+    "ja_short": "視床後外側核",
+    "en": "Right Thalamus, lateral posterior nucleus",
+    "en_short": "Thalamus, lateral posterior nucleus",
+    "side": "R",
+    "base": "Thal_LP",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      79,
+      242,
+      221
+    ],
+    "slice": {
+      "x": 8.68,
+      "y": -14.89,
+      "z": 14.15
+    }
+  },
+  "AAL3-Thal_VA_L": {
+    "ja": "左視床前腹側核",
+    "ja_short": "視床前腹側核",
+    "en": "Left Thalamus, ventral anterior nucleus",
+    "en_short": "Thalamus, ventral anterior nucleus",
+    "side": "L",
+    "base": "Thal_VA",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      21,
+      208,
+      194
+    ],
+    "slice": {
+      "x": -10.5,
+      "y": -5.3,
+      "z": 3.83
+    }
+  },
+  "AAL3-Thal_VA_R": {
+    "ja": "右視床前腹側核",
+    "ja_short": "視床前腹側核",
+    "en": "Right Thalamus, ventral anterior nucleus",
+    "en_short": "Thalamus, ventral anterior nucleus",
+    "side": "R",
+    "base": "Thal_VA",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      21,
+      208,
+      194
+    ],
+    "slice": {
+      "x": 10.15,
+      "y": -3.83,
+      "z": 3.09
+    }
+  },
+  "AAL3-Thal_VL_L": {
+    "ja": "左視床外側腹側核",
+    "ja_short": "視床外側腹側核",
+    "en": "Left Thalamus, ventral lateral nucleus",
+    "en_short": "Thalamus, ventral lateral nucleus",
+    "side": "L",
+    "base": "Thal_VL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      76,
+      174,
+      172
+    ],
+    "slice": {
+      "x": -13.45,
+      "y": -11.94,
+      "z": 6.78
+    }
+  },
+  "AAL3-Thal_VL_R": {
+    "ja": "右視床外側腹側核",
+    "ja_short": "視床外側腹側核",
+    "en": "Right Thalamus, ventral lateral nucleus",
+    "en_short": "Thalamus, ventral lateral nucleus",
+    "side": "R",
+    "base": "Thal_VL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      76,
+      174,
+      172
+    ],
+    "slice": {
+      "x": 13.1,
+      "y": -11.2,
+      "z": 6.78
+    }
+  },
+  "AAL3-Thal_VPL_L": {
+    "ja": "左視床後外側腹側核",
+    "ja_short": "視床後外側腹側核",
+    "en": "Left Thalamus, ventral posterolateral nucleus",
+    "en_short": "Thalamus, ventral posterolateral nucleus",
+    "side": "L",
+    "base": "Thal_VPL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      30,
+      137,
+      140
+    ],
+    "slice": {
+      "x": -17.87,
+      "y": -21.53,
+      "z": 5.3
+    }
+  },
+  "AAL3-Thal_VPL_R": {
+    "ja": "右視床後外側腹側核",
+    "ja_short": "視床後外側腹側核",
+    "en": "Right Thalamus, ventral posterolateral nucleus",
+    "en_short": "Thalamus, ventral posterolateral nucleus",
+    "side": "R",
+    "base": "Thal_VPL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      30,
+      137,
+      140
+    ],
+    "slice": {
+      "x": 16.79,
+      "y": -20.05,
+      "z": 4.56
+    }
+  },
+  "AAL3-Thal_IL_L": {
+    "ja": "左視床髄板内核群",
+    "ja_short": "視床髄板内核群",
+    "en": "Left Thalamus, intralaminar nucleus",
+    "en_short": "Thalamus, intralaminar nucleus",
+    "side": "L",
+    "base": "Thal_IL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      133,
+      234,
+      242
+    ],
+    "slice": {
+      "x": -9.76,
+      "y": -17.84,
+      "z": -0.6
+    }
+  },
+  "AAL3-Thal_IL_R": {
+    "ja": "右視床髄板内核群",
+    "ja_short": "視床髄板内核群",
+    "en": "Right Thalamus, intralaminar nucleus",
+    "en_short": "Thalamus, intralaminar nucleus",
+    "side": "R",
+    "base": "Thal_IL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      133,
+      234,
+      242
+    ],
+    "slice": {
+      "x": 9.41,
+      "y": -17.1,
+      "z": -0.6
+    }
+  },
+  "AAL3-Thal_Re_L": {
+    "ja": "左視床正中核群結合核",
+    "ja_short": "視床正中核群結合核",
+    "en": "Left Thalamus, reuniens nucleus",
+    "en_short": "Thalamus, reuniens nucleus",
+    "side": "L",
+    "base": "Thal_Re",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      68,
+      190,
+      208
+    ],
+    "slice": {
+      "x": -5.34,
+      "y": -8.99,
+      "z": -3.55
+    }
+  },
+  "AAL3-Thal_Re_R": {
+    "ja": "右視床正中核群結合核",
+    "ja_short": "視床正中核群結合核",
+    "en": "Right Thalamus, reuniens nucleus",
+    "en_short": "Thalamus, reuniens nucleus",
+    "side": "R",
+    "base": "Thal_Re",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      68,
+      190,
+      208
+    ],
+    "slice": {
+      "x": 5.73,
+      "y": -8.25,
+      "z": -4.29
+    }
+  },
+  "AAL3-Thal_MDm_L": {
+    "ja": "左視床背内側核（内側部）",
+    "ja_short": "視床背内側核（内側部）",
+    "en": "Left Thalamus, medial magnocellular nucleus",
+    "en_short": "Thalamus, medial magnocellular nucleus",
+    "side": "L",
+    "base": "Thal_MDm",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      17,
+      146,
+      174
+    ],
+    "slice": {
+      "x": -4.6,
+      "y": -15.63,
+      "z": 4.56
+    }
+  },
+  "AAL3-Thal_MDm_R": {
+    "ja": "右視床背内側核（内側部）",
+    "ja_short": "視床背内側核（内側部）",
+    "en": "Right Thalamus, medial magnocellular nucleus",
+    "en_short": "Thalamus, medial magnocellular nucleus",
+    "side": "R",
+    "base": "Thal_MDm",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      17,
+      146,
+      174
+    ],
+    "slice": {
+      "x": 4.25,
+      "y": -14.89,
+      "z": 3.83
+    }
+  },
+  "AAL3-Thal_MDl_L": {
+    "ja": "左視床背内側核（外側部）",
+    "ja_short": "視床背内側核（外側部）",
+    "en": "Left Thalamus, lateral parvocellular nucleus",
+    "en_short": "Thalamus, lateral parvocellular nucleus",
+    "side": "L",
+    "base": "Thal_MDl",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      61,
+      122,
+      140
+    ],
+    "slice": {
+      "x": -7.55,
+      "y": -14.89,
+      "z": 5.3
+    }
+  },
+  "AAL3-Thal_MDl_R": {
+    "ja": "右視床背内側核（外側部）",
+    "ja_short": "視床背内側核（外側部）",
+    "en": "Right Thalamus, lateral parvocellular nucleus",
+    "en_short": "Thalamus, lateral parvocellular nucleus",
+    "side": "R",
+    "base": "Thal_MDl",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      61,
+      122,
+      140
+    ],
+    "slice": {
+      "x": 7.2,
+      "y": -13.42,
+      "z": 4.56
+    }
+  },
+  "AAL3-Thal_LGN_L": {
+    "ja": "左外側膝状体",
+    "ja_short": "外側膝状体",
+    "en": "Left Thalamus, lateral geniculate nucleus",
+    "en_short": "Thalamus, lateral geniculate nucleus",
+    "side": "L",
+    "base": "Thal_LGN",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      51,
+      188,
+      242
+    ],
+    "slice": {
+      "x": -23.04,
+      "y": -24.48,
+      "z": -5.76
+    }
+  },
+  "AAL3-Thal_LGN_R": {
+    "ja": "右外側膝状体",
+    "ja_short": "外側膝状体",
+    "en": "Right Thalamus, lateral geniculate nucleus",
+    "en_short": "Thalamus, lateral geniculate nucleus",
+    "side": "R",
+    "base": "Thal_LGN",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      51,
+      188,
+      242
+    ],
+    "slice": {
+      "x": 21.95,
+      "y": -24.48,
+      "z": -5.02
+    }
+  },
+  "AAL3-Thal_MGN_L": {
+    "ja": "左内側膝状体",
+    "ja_short": "内側膝状体",
+    "en": "Left Thalamus, medial geniculate nucleus",
+    "en_short": "Thalamus, medial geniculate nucleus",
+    "side": "L",
+    "base": "Thal_MGN",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      115,
+      177,
+      208
+    ],
+    "slice": {
+      "x": -15.66,
+      "y": -25.22,
+      "z": -5.76
+    }
+  },
+  "AAL3-Thal_MGN_R": {
+    "ja": "右内側膝状体",
+    "ja_short": "内側膝状体",
+    "en": "Right Thalamus, medial geniculate nucleus",
+    "en_short": "Thalamus, medial geniculate nucleus",
+    "side": "R",
+    "base": "Thal_MGN",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      115,
+      177,
+      208
+    ],
+    "slice": {
+      "x": 15.31,
+      "y": -24.48,
+      "z": -5.76
+    }
+  },
+  "AAL3-Thal_PuI_L": {
+    "ja": "左視床枕（下部）",
+    "ja_short": "視床枕（下部）",
+    "en": "Left Thalamus, pulvinar inferior",
+    "en_short": "Thalamus, pulvinar inferior",
+    "side": "L",
+    "base": "Thal_PuI",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      57,
+      129,
+      174
+    ],
+    "slice": {
+      "x": -17.87,
+      "y": -29.64,
+      "z": 0.14
+    }
+  },
+  "AAL3-Thal_PuI_R": {
+    "ja": "右視床枕（下部）",
+    "ja_short": "視床枕（下部）",
+    "en": "Right Thalamus, pulvinar inferior",
+    "en_short": "Thalamus, pulvinar inferior",
+    "side": "R",
+    "base": "Thal_PuI",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      57,
+      129,
+      174
+    ],
+    "slice": {
+      "x": 16.05,
+      "y": -28.9,
+      "z": -0.6
+    }
+  },
+  "AAL3-Thal_PuM_L": {
+    "ja": "左視床枕（内側部）",
+    "ja_short": "視床枕（内側部）",
+    "en": "Left Thalamus, pulvinar medial",
+    "en_short": "Thalamus, pulvinar medial",
+    "side": "L",
+    "base": "Thal_PuM",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      14,
+      85,
+      140
+    ],
+    "slice": {
+      "x": -13.45,
+      "y": -28.17,
+      "z": 6.04
+    }
+  },
+  "AAL3-Thal_PuM_R": {
+    "ja": "右視床枕（内側部）",
+    "ja_short": "視床枕（内側部）",
+    "en": "Right Thalamus, pulvinar medial",
+    "en_short": "Thalamus, pulvinar medial",
+    "side": "R",
+    "base": "Thal_PuM",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      14,
+      85,
+      140
+    ],
+    "slice": {
+      "x": 12.36,
+      "y": -26.69,
+      "z": 6.78
+    }
+  },
+  "AAL3-Thal_PuA_L": {
+    "ja": "左視床枕（前部）",
+    "ja_short": "視床枕（前部）",
+    "en": "Left Thalamus, pulvinar anterior",
+    "en_short": "Thalamus, pulvinar anterior",
+    "side": "L",
+    "base": "Thal_PuA",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      106,
+      176,
+      242
+    ],
+    "slice": {
+      "x": -12.71,
+      "y": -23.0,
+      "z": 6.78
+    }
+  },
+  "AAL3-Thal_PuA_R": {
+    "ja": "右視床枕（前部）",
+    "ja_short": "視床枕（前部）",
+    "en": "Right Thalamus, pulvinar anterior",
+    "en_short": "Thalamus, pulvinar anterior",
+    "side": "R",
+    "base": "Thal_PuA",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      106,
+      176,
+      242
+    ],
+    "slice": {
+      "x": 10.89,
+      "y": -21.53,
+      "z": 6.78
+    }
+  },
+  "AAL3-Thal_PuL_L": {
+    "ja": "左視床枕",
+    "ja_short": "視床枕",
+    "en": "Left Thalamus, pulvinar lateral",
+    "en_short": "Thalamus, pulvinar lateral",
+    "side": "L",
+    "base": "Thal_PuL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      44,
+      120,
+      208
+    ],
+    "slice": {
+      "x": -18.61,
+      "y": -25.22,
+      "z": 10.46
+    }
+  },
+  "AAL3-Thal_PuL_R": {
+    "ja": "右視床枕",
+    "ja_short": "視床枕",
+    "en": "Right Thalamus, pulvinar lateral",
+    "en_short": "Thalamus, pulvinar lateral",
+    "side": "R",
+    "base": "Thal_PuL",
+    "atlas": "aal3",
+    "group": "間脳",
+    "color": [
+      44,
+      120,
+      208
+    ],
+    "slice": {
+      "x": 16.05,
+      "y": -23.0,
+      "z": 11.94
+    }
+  },
+  "AAL3-VTA_L": {
+    "ja": "左腹側被蓋野",
+    "ja_short": "腹側被蓋野",
+    "en": "Left Ventral tegmental area",
+    "en_short": "Ventral tegmental area",
+    "side": "L",
+    "base": "VTA",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      140,
+      92,
+      77
+    ],
+    "slice": {
+      "x": -3.12,
+      "y": -20.79,
+      "z": -17.56
+    }
+  },
+  "AAL3-VTA_R": {
+    "ja": "右腹側被蓋野",
+    "ja_short": "腹側被蓋野",
+    "en": "Right Ventral tegmental area",
+    "en_short": "Ventral tegmental area",
+    "side": "R",
+    "base": "VTA",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      140,
+      92,
+      77
+    ],
+    "slice": {
+      "x": 4.99,
+      "y": -20.79,
+      "z": -17.56
+    }
+  },
+  "AAL3-SN_pc_L": {
+    "ja": "左黒質 (緻密部)",
+    "ja_short": "黒質 (緻密部)",
+    "en": "Left Substantia nigra, pars compacta",
+    "en_short": "Substantia nigra, pars compacta",
+    "side": "L",
+    "base": "SN_pc",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      242,
+      138,
+      79
+    ],
+    "slice": {
+      "x": -8.29,
+      "y": -18.58,
+      "z": -14.61
+    }
+  },
+  "AAL3-SN_pc_R": {
+    "ja": "右黒質 (緻密部)",
+    "ja_short": "黒質 (緻密部)",
+    "en": "Right Substantia nigra, pars compacta",
+    "en_short": "Substantia nigra, pars compacta",
+    "side": "R",
+    "base": "SN_pc",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      242,
+      138,
+      79
+    ],
+    "slice": {
+      "x": 9.41,
+      "y": -18.58,
+      "z": -14.61
+    }
+  },
+  "AAL3-SN_pr_L": {
+    "ja": "左黒質 (網様部)",
+    "ja_short": "黒質 (網様部)",
+    "en": "Left Substantia nigra, pars reticulata",
+    "en_short": "Substantia nigra, pars reticulata",
+    "side": "L",
+    "base": "SN_pr",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      208,
+      111,
+      28
+    ],
+    "slice": {
+      "x": -9.76,
+      "y": -14.89,
+      "z": -13.87
+    }
+  },
+  "AAL3-SN_pr_R": {
+    "ja": "右黒質 (網様部)",
+    "ja_short": "黒質 (網様部)",
+    "en": "Right Substantia nigra, pars reticulata",
+    "en_short": "Substantia nigra, pars reticulata",
+    "side": "R",
+    "base": "SN_pr",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      208,
+      111,
+      28
+    ],
+    "slice": {
+      "x": 10.89,
+      "y": -14.89,
+      "z": -13.87
+    }
+  },
+  "AAL3-Red_N_L": {
+    "ja": "左赤核",
+    "ja_short": "赤核",
+    "en": "Left Red nucleus",
+    "en_short": "Red nucleus",
+    "side": "L",
+    "base": "Red_N",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      174,
+      135,
+      76
+    ],
+    "slice": {
+      "x": -4.6,
+      "y": -20.05,
+      "z": -10.92
+    }
+  },
+  "AAL3-Red_N_R": {
+    "ja": "右赤核",
+    "ja_short": "赤核",
+    "en": "Right Red nucleus",
+    "en_short": "Red nucleus",
+    "side": "R",
+    "base": "Red_N",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      174,
+      135,
+      76
+    ],
+    "slice": {
+      "x": 5.73,
+      "y": -19.32,
+      "z": -10.92
+    }
+  },
+  "AAL3-LC_L": {
+    "ja": "左青斑核",
+    "ja_short": "青斑核",
+    "en": "Left Locus coeruleus",
+    "en_short": "Locus coeruleus",
+    "side": "L",
+    "base": "LC",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      140,
+      109,
+      30
+    ],
+    "slice": {
+      "x": -4.6,
+      "y": -34.8,
+      "z": -27.89
+    }
+  },
+  "AAL3-LC_R": {
+    "ja": "右青斑核",
+    "ja_short": "青斑核",
+    "en": "Right Locus coeruleus",
+    "en_short": "Locus coeruleus",
+    "side": "R",
+    "base": "LC",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      140,
+      109,
+      30
+    ],
+    "slice": {
+      "x": 5.73,
+      "y": -34.8,
+      "z": -27.89
+    }
+  },
+  "AAL3-Raphe_D": {
+    "ja": "縫線核 (背側)",
+    "ja_short": "縫線核 (背側)",
+    "en": "Raphe nucleus, dorsal",
+    "en_short": "Raphe nucleus, dorsal",
+    "base": "Raphe_D",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      242,
+      225,
+      133
+    ],
+    "slice": {
+      "x": 0.56,
+      "y": -26.69,
+      "z": -10.19
+    }
+  },
+  "AAL3-Raphe_M": {
+    "ja": "縫線核 (内側)",
+    "ja_short": "縫線核 (内側)",
+    "en": "Raphe nucleus, median",
+    "en_short": "Raphe nucleus, median",
+    "base": "Raphe_M",
+    "atlas": "aal3",
+    "group": "脳幹",
+    "color": [
+      208,
+      203,
+      68
+    ],
+    "slice": {
+      "x": -0.17,
+      "y": -30.38,
+      "z": -21.99
+    }
+  },
+  "AAL3-Cerebellum_Crus1_L": {
+    "ja": "左小脳Crus1",
+    "ja_short": "小脳Crus1",
+    "en": "Left Crus I of cerebellar hemisphere",
+    "en_short": "Crus I of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_Crus1",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      77,
+      80,
+      140
+    ],
+    "slice": {
+      "x": -34.84,
+      "y": -68.73,
+      "z": -30.84
+    }
+  },
+  "AAL3-Cerebellum_Crus1_R": {
+    "ja": "右小脳Crus1",
+    "ja_short": "小脳Crus1",
+    "en": "Right Crus I of cerebellar hemisphere",
+    "en_short": "Crus I of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_Crus1",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      77,
+      80,
+      140
+    ],
+    "slice": {
+      "x": 38.91,
+      "y": -68.73,
+      "z": -31.57
+    }
+  },
+  "AAL3-Cerebellum_Crus2_L": {
+    "ja": "左小脳Crus2",
+    "ja_short": "小脳Crus2",
+    "en": "Left Crus II of cerebellar hemisphere",
+    "en_short": "Crus II of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_Crus2",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      80,
+      79,
+      242
+    ],
+    "slice": {
+      "x": -27.46,
+      "y": -75.37,
+      "z": -39.69
+    }
+  },
+  "AAL3-Cerebellum_Crus2_R": {
+    "ja": "右小脳Crus2",
+    "ja_short": "小脳Crus2",
+    "en": "Right Crus II of cerebellar hemisphere",
+    "en_short": "Crus II of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_Crus2",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      80,
+      79,
+      242
+    ],
+    "slice": {
+      "x": 33.01,
+      "y": -70.94,
+      "z": -41.9
+    }
+  },
+  "AAL3-Cerebellum_3_L": {
+    "ja": "左小脳3",
+    "ja_short": "小脳3",
+    "en": "Left Lobule III of cerebellar hemisphere",
+    "en_short": "Lobule III of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_3",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      30,
+      21,
+      208
+    ],
+    "slice": {
+      "x": -7.55,
+      "y": -39.23,
+      "z": -20.51
+    }
+  },
+  "AAL3-Cerebellum_3_R": {
+    "ja": "右小脳3",
+    "ja_short": "小脳3",
+    "en": "Right Lobule III of cerebellar hemisphere",
+    "en_short": "Lobule III of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_3",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      30,
+      21,
+      208
+    ],
+    "slice": {
+      "x": 13.84,
+      "y": -36.28,
+      "z": -21.25
+    }
+  },
+  "AAL3-Cerebellum_4_5_L": {
+    "ja": "左小脳4_5",
+    "ja_short": "小脳4_5",
+    "en": "Left Lobules IV, V of cerebellar hemisphere",
+    "en_short": "Lobules IV, V of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_4_5",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      86,
+      76,
+      174
+    ],
+    "slice": {
+      "x": -14.19,
+      "y": -45.13,
+      "z": -19.04
+    }
+  },
+  "AAL3-Cerebellum_4_5_R": {
+    "ja": "右小脳4_5",
+    "ja_short": "小脳4_5",
+    "en": "Right Lobules IV, V of cerebellar hemisphere",
+    "en_short": "Lobules IV, V of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_4_5",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      86,
+      76,
+      174
+    ],
+    "slice": {
+      "x": 18.26,
+      "y": -44.39,
+      "z": -19.77
+    }
+  },
+  "AAL3-Cerebellum_6_L": {
+    "ja": "左小脳6",
+    "ja_short": "小脳6",
+    "en": "Left Lobule VI of cerebellar hemisphere",
+    "en_short": "Lobule VI of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_6",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      45,
+      30,
+      140
+    ],
+    "slice": {
+      "x": -22.3,
+      "y": -60.62,
+      "z": -24.2
+    }
+  },
+  "AAL3-Cerebellum_6_R": {
+    "ja": "右小脳6",
+    "ja_short": "小脳6",
+    "en": "Right Lobule VI of cerebellar hemisphere",
+    "en_short": "Lobule VI of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_6",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      45,
+      30,
+      140
+    ],
+    "slice": {
+      "x": 25.64,
+      "y": -59.88,
+      "z": -25.67
+    }
+  },
+  "AAL3-Cerebellum_7b_L": {
+    "ja": "左小脳7b",
+    "ja_short": "小脳7b",
+    "en": "Left Lobule VIIB of cerebellar hemisphere",
+    "en_short": "Lobule VIIB of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_7b",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      153,
+      133,
+      242
+    ],
+    "slice": {
+      "x": -31.15,
+      "y": -62.09,
+      "z": -44.85
+    }
+  },
+  "AAL3-Cerebellum_7b_R": {
+    "ja": "右小脳7b",
+    "ja_short": "小脳7b",
+    "en": "Right Lobule VIIb of cerebellar hemisphere",
+    "en_short": "Lobule VIIb of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_7b",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      153,
+      133,
+      242
+    ],
+    "slice": {
+      "x": 35.96,
+      "y": -65.78,
+      "z": -49.27
+    }
+  },
+  "AAL3-Cerebellum_8_L": {
+    "ja": "左小脳8",
+    "ja_short": "小脳8",
+    "en": "Left Lobule VIII of cerebellar hemisphere",
+    "en_short": "Lobule VIII of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_8",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      100,
+      68,
+      208
+    ],
+    "slice": {
+      "x": -24.51,
+      "y": -56.19,
+      "z": -49.27
+    }
+  },
+  "AAL3-Cerebellum_8_R": {
+    "ja": "右小脳8",
+    "ja_short": "小脳8",
+    "en": "Right Lobule VIII of cerebellar hemisphere",
+    "en_short": "Lobule VIII of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_8",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      100,
+      68,
+      208
+    ],
+    "slice": {
+      "x": 26.38,
+      "y": -58.4,
+      "z": -51.49
+    }
+  },
+  "AAL3-Cerebellum_9_L": {
+    "ja": "左小脳9",
+    "ja_short": "小脳9",
+    "en": "Left Lobule IX of cerebellar hemisphere",
+    "en_short": "Lobule IX of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_9",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      61,
+      17,
+      174
+    ],
+    "slice": {
+      "x": -9.76,
+      "y": -51.03,
+      "z": -47.8
+    }
+  },
+  "AAL3-Cerebellum_9_R": {
+    "ja": "右小脳9",
+    "ja_short": "小脳9",
+    "en": "Right Lobule IX of cerebellar hemisphere",
+    "en_short": "Lobule IX of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_9",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      61,
+      17,
+      174
+    ],
+    "slice": {
+      "x": 10.89,
+      "y": -51.03,
+      "z": -47.8
+    }
+  },
+  "AAL3-Cerebellum_10_L": {
+    "ja": "左小脳10",
+    "ja_short": "小脳10",
+    "en": "Left Lobule X of cerebellar hemisphere",
+    "en_short": "Lobule X of cerebellar hemisphere",
+    "side": "L",
+    "base": "Cerebellum_10",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      87,
+      61,
+      140
+    ],
+    "slice": {
+      "x": -21.56,
+      "y": -35.54,
+      "z": -43.37
+    }
+  },
+  "AAL3-Cerebellum_10_R": {
+    "ja": "右小脳10",
+    "ja_short": "小脳10",
+    "en": "Right Lobule X of cerebellar hemisphere",
+    "en_short": "Lobule X of cerebellar hemisphere",
+    "side": "R",
+    "base": "Cerebellum_10",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      87,
+      61,
+      140
+    ],
+    "slice": {
+      "x": 27.11,
+      "y": -35.54,
+      "z": -43.37
+    }
+  },
+  "AAL3-Vermis_1_2": {
+    "ja": "小脳虫部 1_2",
+    "ja_short": "小脳虫部 1_2",
+    "en": "Lobules I, II of vermis",
+    "en_short": "Lobules I, II of vermis",
+    "base": "Vermis_1_2",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      121,
+      51,
+      242
+    ],
+    "slice": {
+      "x": 2.04,
+      "y": -39.97,
+      "z": -21.99
+    }
+  },
+  "AAL3-Vermis_3": {
+    "ja": "小脳虫部 3",
+    "ja_short": "小脳虫部 3",
+    "en": "Lobule III of vermis",
+    "en_short": "Lobule III of vermis",
+    "base": "Vermis_3",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      153,
+      115,
+      208
+    ],
+    "slice": {
+      "x": 2.78,
+      "y": -41.44,
+      "z": -13.14
+    }
+  },
+  "AAL3-Vermis_4_5": {
+    "ja": "小脳虫部 4_5",
+    "ja_short": "小脳虫部 4_5",
+    "en": "Lobules IV, V of vermis",
+    "en_short": "Lobules IV, V of vermis",
+    "base": "Vermis_4_5",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      110,
+      57,
+      174
+    ],
+    "slice": {
+      "x": 2.04,
+      "y": -53.98,
+      "z": -7.97
+    }
+  },
+  "AAL3-Vermis_6": {
+    "ja": "小脳虫部 6",
+    "ja_short": "小脳虫部 6",
+    "en": "Lobule VI of vermis",
+    "en_short": "Lobule VI of vermis",
+    "base": "Vermis_6",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      77,
+      14,
+      140
+    ],
+    "slice": {
+      "x": 2.04,
+      "y": -68.73,
+      "z": -16.82
+    }
+  },
+  "AAL3-Vermis_7": {
+    "ja": "小脳虫部 7",
+    "ja_short": "小脳虫部 7",
+    "en": "Lobule VII of vermis",
+    "en_short": "Lobule VII of vermis",
+    "base": "Vermis_7",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      180,
+      106,
+      242
+    ],
+    "slice": {
+      "x": 2.78,
+      "y": -73.89,
+      "z": -26.41
+    }
+  },
+  "AAL3-Vermis_8": {
+    "ja": "小脳虫部 8",
+    "ja_short": "小脳虫部 8",
+    "en": "Lobule VIII of vermis",
+    "en_short": "Lobule VIII of vermis",
+    "base": "Vermis_8",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      141,
+      44,
+      208
+    ],
+    "slice": {
+      "x": 2.04,
+      "y": -66.52,
+      "z": -36.0
+    }
+  },
+  "AAL3-Vermis_9": {
+    "ja": "小脳虫部 9",
+    "ja_short": "小脳虫部 9",
+    "en": "Lobule IX of vermis",
+    "en_short": "Lobule IX of vermis",
+    "base": "Vermis_9",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      146,
+      96,
+      174
+    ],
+    "slice": {
+      "x": 2.04,
+      "y": -56.93,
+      "z": -36.74
+    }
+  },
+  "AAL3-Vermis_10": {
+    "ja": "小脳虫部 10",
+    "ja_short": "小脳虫部 10",
+    "en": "Lobule X of vermis",
+    "en_short": "Lobule X of vermis",
+    "base": "Vermis_10",
+    "atlas": "aal3",
+    "group": "小脳",
+    "color": [
+      110,
+      46,
+      140
+    ],
+    "slice": {
+      "x": 1.3,
+      "y": -48.08,
+      "z": -33.05
+    }
   }
 }
