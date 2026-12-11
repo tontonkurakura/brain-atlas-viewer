@@ -57,6 +57,7 @@
   #desc h3{margin:0 0 4px;font-size:13px;color:#fff}
   #desc dt{color:#8fa3cc;font-size:11px;margin-top:5px}
   #desc dd{margin:0}
+  #desc dd.refs{font-size:11px;color:#b7c3dd}
   #atlasMsg{display:none;font-size:11px;color:#8fa3cc;margin-top:6px}
   #atlasMsg.on{display:block}
   #atlas button.busy{opacity:.6}
@@ -404,6 +405,7 @@
     <button data-a="dkt">ミクロ</button>
     <button data-a="arterial">血管支配</button>
     <button data-a="glasser">機能</button>
+    <button data-a="aal3">AAL3</button>
     <button data-a="tract">トラクト</button>
   </div>
   <div id="atlasMsg"></div>
@@ -508,6 +510,12 @@
                  rel="noopener noreferrer">JHU Arterial Atlas</a>（Level 1・32 領域）<br>
               <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank"
                  rel="noopener noreferrer">CC BY-SA 4.0</a></td></tr>
+      <tr><th>AAL3</th>
+          <td><a href="https://doi.org/10.1016/j.neuroimage.2019.116189" target="_blank"
+                 rel="noopener noreferrer">Automated Anatomical Labelling 3</a>（Rolls et al. 2020・166 区分）<br>
+              <a href="https://www.gin.cnrs.fr/en/tools/aal/" target="_blank"
+                 rel="noopener noreferrer">GIN（Université de Bordeaux）</a>配布の v1。
+              MNI 空間の区分をこの標準脳へそのまま重ねているため、数 mm のずれがあります</td></tr>
       <tr><th>トラクトグラフィー</th>
           <td><a href="https://brain.labsolver.org/hcp_trk_atlas.html" target="_blank"
                  rel="noopener noreferrer">HCP1065 Tractography Atlas</a>（Yeh 2022・1065 例の平均・87 本）<br>
@@ -1115,6 +1123,14 @@ const ATLASES = {
              hidden:true, focusGhost:true, focusGrey:true,
              pair:'glasser', pairLabel:['皮質区分','ネットワーク'], pairOn:1,
              groups:['ネットワーク', ...GLASSER_SUB] },
+  /* AAL3（Rolls et al., NeuroImage 2020）。166 区分。資産は tools/build_aal3.py が
+     ref/aal3/ から作る。**ラベル画像は Colin27 系の MNI 空間で配られていて、この
+     格子（MNI152）へは最近傍で載せ替えただけ。**DKT の海馬・被殻などと比べると
+     重心で 2〜3mm ずれる。大分類は旧ブログ版の日本語資料の category をそのまま使う。
+     解説（notes.json）は左右で文が違う区分があるので、base ではなく区分名で引く。 */
+  aal3: { name:'AAL3', model:'brain_aal3.glb',
+          groups:['前頭葉','頭頂葉','側頭葉','後頭葉','島皮質','大脳辺縁系','大脳基底核',
+                  '間脳','脳幹','小脳'] },
   /* 白質線維。**このアトラスだけ性質が違う。**
      - 線維束は重なるのでラベルボリュームが無い。断面は解剖（DKT）のものを流用し、
        線維は 3D にだけ出す（labelAtlas）
@@ -1529,6 +1545,7 @@ cTipsBtn.onclick = ()=>{
 
    ここに載っていないアトラス（血管支配・トラクトグラフィー）は皮質と皮質下を
    分けられないので、操作子ごと出さない。 */
+const AAL3_CTX = new Set(['前頭葉','頭頂葉','側頭葉','後頭葉','島皮質','大脳辺縁系']);
 const SCOPE = {
   dkt:   { cortex: /^ctx-/,                                   wm: /Cerebral-White-Matter$/ },
   macro: { cortex: /^Macro-\w+-(frontal|parietal|temporal|occipital|insula|limbic)$/,
@@ -1537,6 +1554,9 @@ const SCOPE = {
      DKT から借りた皮質下。名前ではなく `group` で見る。 */
   glasser: { cortex: (n, v) => v && !GLASSER_NONCTX.has(v.group),
              wm: (n, v) => v && v.group === '白質' },
+  /* AAL3 には白質が無い。大脳辺縁系のうち海馬と扁桃体は DKT と揃えて皮質下に寄せる */
+  aal3: { cortex: (n, v) => v && AAL3_CTX.has(v.group) && !/^AAL3-(Hippocampus|Amygdala)_/.test(n),
+          wm: () => false },
 };
 
 /* メッシュ 1 つの区分。null は分類できないもの（常に出す） */
@@ -1941,7 +1961,9 @@ function renderNotes(){
   const el = document.getElementById('desc');
   if (!el) return;
   const L = selected && labels[selected];
-  const n = L && notes[L.atlas] && notes[L.atlas][L.base];
+  /* 区分名で引けたらそれ（AAL3 は左右で文が違う）、無ければ左右共通の base */
+  const N = L && notes[L.atlas];
+  const n = N && (N[selected] || N[L.base]);
   if (!n) { el.classList.remove('on'); el.innerHTML = ''; return; }
   const esc = x => String(x).replace(/[&<>"]/g, c =>
     ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
@@ -1965,8 +1987,10 @@ function renderNotes(){
   el.innerHTML = `<h3>${esc(L.ja_short || L.ja || L.base)}</h3><dl>`
     + row('説明', n.description)
     + row('機能', n.function) + row('臨床', n.clinical)
-    + row('ネットワーク', n.network) + row('主な結合', conn)
-    + row('主な接続先（HCP-MMP、到達確率の高い順）', regs) + '</dl>';
+    + row('ネットワーク', n.network) + row('主な結合', conn || n.connects)
+    + row('主な接続先（HCP-MMP、到達確率の高い順）', regs)
+    + (n.refs && n.refs.length ? `<dt>文献</dt><dd class="refs">${n.refs.map(esc).join('<br>')}</dd>` : '')
+    + '</dl>';
   el.classList.add('on');
   el.scrollTop = 0;
 }
