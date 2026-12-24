@@ -27,7 +27,8 @@
 - 静的ファイルを配るだけで動く
 
 ```bash
-python3 -m http.server 8791    # このフォルダで
+python3 -m http.server 8791      # ローカルプレビュー
+python3 tools/validate_assets.py # JSON・GLB・スライス画像・JS構文の検証（CI でも自動実行）
 ```
 
 **`file://` では動かない。**ブラウザが `file://` からのデータ取得を遮断するため、
