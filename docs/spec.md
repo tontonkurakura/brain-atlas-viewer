@@ -27,11 +27,14 @@ python3 -m http.server 8791
 | `assets/<面>/label_atlas.webp` | 領域色の断面（ミクロ） |
 | `assets/<面>/label_atlas_macro.webp` | 領域色の断面（マクロ） |
 | `assets/<面>/label_atlas_arterial.webp` | 領域色の断面（血管支配） |
+| `brain_aal3.glb`, `assets/<面>/label_atlas_aal3.webp` | AAL3 のモデル（166 区分）と断面。**この 2 つと `labels.json` の `AAL3-*`、`notes.json` の `aal3` だけは `brainslice` ではなく `tools/build_aal3.py` が作る** |
 | `assets/slice_metadata.json` | 各面のスライス座標、タイルの並び、軸の向き。`atlas.labels` にアトラスごとのラベル画像 |
 | `labels.json` | 領域名の日英、大分類、色、代表スライス（`slice`。world RAS mm）、`atlas`、`side`（`"L"`/`"R"`、正中は持たない）、`ja_short`/`en_short`（左右を外した名前）、`merge`（左右で 1 つとして扱う印） |
-| `notes.json` | 選んだ領域の解説。`{アトラス: {base 名: …}}`。旧ブログ版アトラス（tonkura-blog）から移した。**`dkt`**：機能・臨床・ネットワーク・主な結合（`brain_annotations.json` の 43 件中 40 件。`bankssts`・`frontalpole`・`temporalpole` は区分が無いので移していない。`Thalamus-Proper` は `Thalamus` に直した）。**`tract`**：46 本の説明（`tract-names-ja.json`）と、25 本の左右別の接続先（HCP-MMP の区分、到達確率 50% 以上の上位 10。`tract_to_region_connectome.json`。旧名 `CStr_*`→`CS_*`、`CTh_*`→`TR_*`、`PTAT`→`PAT`、`SLF_I/II/III`→`SLF1/2/3` と読み替え、対応の無い `C_R` は外した） |
+| `notes.json` | 選んだ領域の解説。`{アトラス: {base 名: …}}`。旧ブログ版アトラス（tonkura-blog）から移した。**`dkt`**：機能・臨床・ネットワーク・主な結合（`brain_annotations.json` の 43 件中 40 件。`bankssts`・`frontalpole`・`temporalpole` は区分が無いので移していない。`Thalamus-Proper` は `Thalamus` に直した）。**`tract`**：46 本の説明（`tract-names-ja.json`）と、25 本の左右別の接続先（HCP-MMP の区分、到達確率 50% 以上の上位 10。`tract_to_region_connectome.json`。旧名 `CStr_*`→`CS_*`、`CTh_*`→`TR_*`、`PTAT`→`PAT`、`SLF_I/II/III`→`SLF1/2/3` と読み替え、対応の無い `C_R` は外した）。**`aal3`**：166 区分の機能・ネットワーク・障害時の症候・主な結合・文献（`ref/aal3/aal3_ja.json`）。左右で文が違う区分があるので、**キーは base ではなく区分名**（`AAL3-Precentral_L`）。`viewer.html` は区分名で引き、無ければ base で引く |
+| `tools/build_aal3.py` | `ref/aal3/` から AAL3 の資産を作る（numpy と Pillow だけ）。AAL3 v1 のラベル画像（1 mm、MNI 空間）をこのビューアの 256³ 格子へ**最近傍で載せ替えるだけ**で、位置合わせはしない。DKT の海馬・被殻・尾状核・視床・扁桃体と比べると重心で 2〜3 mm ずれる。3D は区分ごとに Surface Nets＋Taubin 平滑化（1,500 ボクセルを超える区分は 2 mm に間引いてから）。何度流しても同じ結果になり、`AAL3-*` と `aal3` の項目だけを書き換える |
 | `tools/quantize_glb.py` | `*.glb` を量子化する（位置 int16・法線 int8・添字 uint16）。転送量がおよそ半分になる。量子化済みのものは飛ばす。モデルを作り直したら `check_alignment` を通してからかける |
-| `ref/legacy/` | 旧ブログ版アトラスの日本語資料のうち、このビューアにまだ対応するアトラスが無いもの（AAL3 166 区分の機能・症候、ブロードマン野 44 野）。**ビューアは読まない**。消える前に残しておくためのもの |
+| `ref/aal3/` | AAL3 の元データ：`AAL3v1_1mm.nii.gz` と番号表 `.nii.txt`（旧ブログ版アトラスと同じ v1）、日本語の解説 `aal3_ja.json`（旧ブログ版の `AAL3_Jap.json` のまま） |
+| `ref/legacy/` | 旧ブログ版アトラスの日本語資料のうち、このビューアにまだ対応するアトラスが無いもの（ブロードマン野 44 野）。**ビューアは読まない**。消える前に残しておくためのもの |
 | `vendor/three/` | three.js r163、無改変（MIT）。外部を読まないので回線なしで開ける |
 | `docs/spec.md` | この文書 |
 
