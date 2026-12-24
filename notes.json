@@ -1,397 +1,2497 @@
 {
- "caudalanteriorcingulate": {
-  "function": "前帯状皮質の尾側部。認知的葛藤の検出・エラーモニタリング・実行制御に関与。背側前帯状皮質とも呼ばれる。",
-  "clinical": "障害時：遂行機能障害・注意障害。ACC全体の障害は無動性無言症を引き起こしうる。",
-  "network": "実行制御ネットワーク",
-  "connections": [
-   "rostralmiddlefrontal",
-   "superiorfrontal",
-   "precentral"
-  ]
+ "dkt": {
+  "caudalanteriorcingulate": {
+   "function": "前帯状皮質の尾側部。認知的葛藤の検出・エラーモニタリング・実行制御に関与。背側前帯状皮質とも呼ばれる。",
+   "clinical": "障害時：遂行機能障害・注意障害。ACC全体の障害は無動性無言症を引き起こしうる。",
+   "network": "実行制御ネットワーク",
+   "connections": [
+    "rostralmiddlefrontal",
+    "superiorfrontal",
+    "precentral"
+   ]
+  },
+  "caudalmiddlefrontal": {
+   "function": "中前頭回後部。背外側前頭前野（DLPFC）の一部。ワーキングメモリ・認知的柔軟性・実行機能を担う。",
+   "clinical": "障害時：ワーキングメモリ障害、遂行機能障害。左半球障害で非流暢性失語を伴うことがある。",
+   "network": "実行制御ネットワーク・前頭頭頂ネットワーク",
+   "connections": [
+    "rostralmiddlefrontal",
+    "superiorfrontal",
+    "inferiorparietal"
+   ]
+  },
+  "cuneus": {
+   "function": "後頭葉内側面の楔形皮質。一次視覚野（V1）に隣接し、視野の上半分の視覚情報処理に関与。",
+   "clinical": "障害時：下側の視野欠損（下四半盲）。両側障害で上視野の皮質盲。",
+   "network": "視覚ネットワーク",
+   "connections": [
+    "pericalcarine",
+    "lingual",
+    "lateraloccipital"
+   ]
+  },
+  "entorhinal": {
+   "function": "海馬への情報の入出力ゲートとして機能。嗅内皮質は海馬-新皮質間の情報変換の中継点であり、エピソード記憶・空間記憶の形成に不可欠。",
+   "clinical": "障害時：記憶障害（特に新規記憶形成）。アルツハイマー病では最早期に萎縮する領域の一つ。",
+   "network": "デフォルトモードネットワーク・記憶ネットワーク",
+   "connections": [
+    "Hippocampus",
+    "parahippocampal",
+    "Amygdala"
+   ]
+  },
+  "fusiform": {
+   "function": "側頭葉下面の紡錘状回。顔認識（右優位）・文字認識（左優位：視覚語形野）・物体カテゴリー認識に関与。",
+   "clinical": "障害時：相貌失認（右側障害）、純粋失読（左側障害）、視覚物体失認。",
+   "network": "腹側視覚ストリーム",
+   "connections": [
+    "inferiortemporal",
+    "parahippocampal",
+    "lateraloccipital"
+   ]
+  },
+  "inferiorparietal": {
+   "function": "下頭頂小葉（縁上回・角回を含む）。空間認知・道具使用・注意・言語（角回：意味処理）に関与。",
+   "clinical": "障害時：左側障害で観念運動失行・失算・失読失書（Gerstmann症候群）。右側障害で半側空間無視。",
+   "network": "背側注意ネットワーク・言語ネットワーク",
+   "connections": [
+    "superiorparietal",
+    "supramarginal",
+    "superiortemporal"
+   ]
+  },
+  "inferiortemporal": {
+   "function": "下側頭回。腹側視覚処理ストリームの一部。高次視覚カテゴリー（動物・道具など）の認識に関与。",
+   "clinical": "障害時：視覚物体失認・相貌失認の一部。意味記憶の障害。",
+   "network": "腹側視覚ストリーム",
+   "connections": [
+    "fusiform",
+    "middletemporal",
+    "lateraloccipital"
+   ]
+  },
+  "isthmuscingulate": {
+   "function": "帯状回の峡部。後帯状皮質と海馬傍回を連絡する移行領域。記憶と空間ナビゲーションの統合に関与。",
+   "clinical": "障害時：記憶障害・空間見当識障害。デフォルトモードネットワークの一部として機能低下は認知症早期から観察。",
+   "network": "デフォルトモードネットワーク",
+   "connections": [
+    "posteriorcingulate",
+    "parahippocampal",
+    "Hippocampus"
+   ]
+  },
+  "lateraloccipital": {
+   "function": "後頭葉外側面。背側・腹側視覚ストリームの統合部位。形状・物体認識、動体視に関与。",
+   "clinical": "障害時：視覚物体失認・視野欠損。",
+   "network": "視覚ネットワーク",
+   "connections": [
+    "cuneus",
+    "fusiform",
+    "inferiortemporal"
+   ]
+  },
+  "lateralorbitofrontal": {
+   "function": "外側眼窩前頭皮質。報酬価値の評価・意思決定・情動調節・社会的判断に関与。扁桃体との強い連絡を持つ。",
+   "clinical": "障害時：衝動制御障害・脱抑制・社会的判断力の低下。前頭葉症状の一型。",
+   "network": "辺縁系・報酬ネットワーク",
+   "connections": [
+    "medialorbitofrontal",
+    "Amygdala",
+    "parsorbitalis"
+   ]
+  },
+  "lingual": {
+   "function": "舌状回。一次視覚野と腹側視覚ストリームの中間。色処理・視覚的形状認識・夢（視覚的内容）に関与。",
+   "clinical": "障害時：色認識障害（大脳性色覚異常）・視覚失認の一部。",
+   "network": "視覚ネットワーク",
+   "connections": [
+    "pericalcarine",
+    "cuneus",
+    "fusiform"
+   ]
+  },
+  "medialorbitofrontal": {
+   "function": "内側眼窩前頭皮質。報酬の主観的価値評価・情動学習・意思決定に関与。ソマティックマーカー仮説の中核領域。",
+   "clinical": "障害時：意思決定障害（リスク評価不全）・社会行動障害・脱抑制。vmPFC損傷症例（Phineas Gage等）で古くから知られる。",
+   "network": "デフォルトモードネットワーク・報酬ネットワーク",
+   "connections": [
+    "lateralorbitofrontal",
+    "Amygdala",
+    "rostralanteriorcingulate"
+   ]
+  },
+  "middletemporal": {
+   "function": "中側頭回。言語処理（意味記憶・語彙アクセス）・概念処理・運動観察に関与。左半球優位。",
+   "clinical": "障害時：語義失語（アノミア）・意味記憶障害。意味性認知症では進行性に萎縮。",
+   "network": "言語ネットワーク・腹側注意ネットワーク",
+   "connections": [
+    "superiortemporal",
+    "inferiortemporal",
+    "inferiorparietal"
+   ]
+  },
+  "parahippocampal": {
+   "function": "海馬傍回。場所・文脈・シーン記憶に関与（海馬傍回場所領域：PPA）。海馬への入力路として機能。",
+   "clinical": "障害時：地誌的障害・場所認識障害・エピソード記憶障害。アルツハイマー病早期から萎縮。",
+   "network": "デフォルトモードネットワーク・記憶ネットワーク",
+   "connections": [
+    "Hippocampus",
+    "entorhinal",
+    "isthmuscingulate"
+   ]
+  },
+  "paracentral": {
+   "function": "中心傍小葉。中心前回・中心後回の内側面。下肢の運動（皮質脊髄路）・体性感覚に関与。排尿・排便の随意制御にも関与。",
+   "clinical": "障害時：対側下肢の運動麻痺・感覚障害。両側障害で排尿障害（傍矢状面髄膜腫等）。",
+   "network": "体性運動ネットワーク",
+   "connections": [
+    "precentral",
+    "postcentral",
+    "superiorfrontal"
+   ]
+  },
+  "parsopercularis": {
+   "function": "弁蓋部。Broca野（44野）の主要部。音韻処理・構文処理・言語産生に関与。左半球優位。",
+   "clinical": "障害時：Broca失語（非流暢性失語）・発語失行。左側優位半球での障害で明著。",
+   "network": "言語ネットワーク",
+   "connections": [
+    "parstriangularis",
+    "precentral",
+    "superiortemporal"
+   ]
+  },
+  "parsorbitalis": {
+   "function": "眼窩部。下前頭回腹側部。言語的意味処理・作業記憶・社会認知に関与。",
+   "clinical": "障害時：言語の意味理解障害・社会的認知の一部障害。",
+   "network": "言語ネットワーク",
+   "connections": [
+    "parsopercularis",
+    "parstriangularis",
+    "lateralorbitofrontal"
+   ]
+  },
+  "parstriangularis": {
+   "function": "三角部。Broca野（45野）。意味処理・語彙選択・作業記憶・音楽処理に関与。左半球優位。",
+   "clinical": "障害時：失語（特に語彙選択の困難）・意味処理障害。",
+   "network": "言語ネットワーク",
+   "connections": [
+    "parsopercularis",
+    "parsorbitalis",
+    "rostralmiddlefrontal"
+   ]
+  },
+  "pericalcarine": {
+   "function": "鳥距溝周囲皮質。一次視覚野（V1/BA17）そのもの。対側の視野の網膜マップ（retinotopic map）を持つ。",
+   "clinical": "障害時：同名半盲（対側視野欠損）。黄斑回避が特徴。後大脳動脈梗塞で生じる。",
+   "network": "一次視覚ネットワーク",
+   "connections": [
+    "cuneus",
+    "lingual",
+    "lateraloccipital"
+   ]
+  },
+  "postcentral": {
+   "function": "中心後回。一次体性感覚野（S1/BA3,1,2）。対側の身体からの触覚・位置覚・温痛覚情報を受容し処理。体部位局在あり。",
+   "clinical": "障害時：対側の感覚障害（位置覚・識別覚が主）。皮質感覚障害（立体認知覚障害など）。",
+   "network": "体性感覚ネットワーク",
+   "connections": [
+    "precentral",
+    "superiorparietal",
+    "paracentral"
+   ]
+  },
+  "posteriorcingulate": {
+   "function": "後帯状皮質（PCC）。デフォルトモードネットワーク（DMN）の中核。自伝的記憶・自己参照処理・マインドワンダリングに関与。安静時に最も代謝活性が高い領域の一つ。",
+   "clinical": "障害時：記憶障害・注意障害。アルツハイマー病でFDG-PETの代謝低下が早期からみられる。",
+   "network": "デフォルトモードネットワーク",
+   "connections": [
+    "precuneus",
+    "isthmuscingulate",
+    "medialorbitofrontal"
+   ]
+  },
+  "precentral": {
+   "function": "中心前回。一次運動野（M1/BA4）。対側の随意運動を制御。皮質脊髄路・皮質核路の起源。上肢（手）の支配野が最大（ホムンクルス）。",
+   "clinical": "障害時：対側の運動麻痺（中枢性）。上肢遠位部が最も影響を受けやすい。中大脳動脈梗塞で生じる。",
+   "network": "体性運動ネットワーク",
+   "connections": [
+    "postcentral",
+    "paracentral",
+    "caudalmiddlefrontal"
+   ]
+  },
+  "precuneus": {
+   "function": "楔前部。頭頂葉内側面。デフォルトモードネットワークの中核。自己意識・エピソード記憶想起・視空間イメージ・意識的経験に関与。",
+   "clinical": "障害時：記憶障害・自己意識の変容。意識障害（植物状態）でのDMN機能低下の重要部位。",
+   "network": "デフォルトモードネットワーク",
+   "connections": [
+    "posteriorcingulate",
+    "superiorparietal",
+    "isthmuscingulate"
+   ]
+  },
+  "rostralanteriorcingulate": {
+   "function": "吻側前帯状皮質（rACC）。情動処理・共感・痛みの情動的側面・うつ病の病態に深く関与。扁桃体との強い連絡。",
+   "clinical": "障害時・機能変容：うつ病・PTSD・不安障害での機能異常。深部脳刺激（DBS）の標的部位（治療抵抗性うつ）。",
+   "network": "辺縁系・情動ネットワーク",
+   "connections": [
+    "caudalanteriorcingulate",
+    "medialorbitofrontal",
+    "Amygdala"
+   ]
+  },
+  "rostralmiddlefrontal": {
+   "function": "吻側中前頭回。DLPFC前部・前頭極に近い領域。計画・抽象的推論・認知的柔軟性・メタ認知に関与。",
+   "clinical": "障害時：遂行機能障害・計画立案困難・認知的柔軟性の低下。",
+   "network": "実行制御ネットワーク",
+   "connections": [
+    "caudalmiddlefrontal",
+    "superiorfrontal",
+    "parstriangularis"
+   ]
+  },
+  "superiorfrontal": {
+   "function": "上前頭回。補足運動野（SMA）を含む。運動の計画・開始・シーケンス制御・遂行機能に関与。",
+   "clinical": "障害時：運動開始の困難（無動）・遂行機能障害。両側SMA障害で超皮質性運動失語・失行。",
+   "network": "実行制御ネットワーク・体性運動ネットワーク",
+   "connections": [
+    "precentral",
+    "rostralmiddlefrontal",
+    "paracentral"
+   ]
+  },
+  "superiorparietal": {
+   "function": "上頭頂小葉（BA5・7）。背側視覚ストリームの終着点。視覚誘導性の到達・把握運動・空間的注意の制御に関与。",
+   "clinical": "障害時：視覚性失調・空間的注意障害。左側障害で観念運動失行の一部。",
+   "network": "背側注意ネットワーク・体性感覚ネットワーク",
+   "connections": [
+    "inferiorparietal",
+    "postcentral",
+    "precuneus"
+   ]
+  },
+  "superiortemporal": {
+   "function": "上側頭回。聴覚連合野・Wernicke野（BA22）を含む。音声言語理解・聴覚処理・社会認知（Theory of Mind）に関与。左半球優位。",
+   "clinical": "障害時：Wernicke失語（流暢性失語・理解障害）。社会的認知障害（自閉スペクトラム症との関連）。",
+   "network": "言語ネットワーク・聴覚ネットワーク",
+   "connections": [
+    "middletemporal",
+    "supramarginal"
+   ]
+  },
+  "supramarginal": {
+   "function": "縁上回（BA40）。言語の音韻的短期記憶・音韻ループ（ワーキングメモリ）・体性感覚と視覚の統合・道具操作に関与。",
+   "clinical": "障害時：伝導失語（復唱障害）・観念運動失行（左側）。",
+   "network": "言語ネットワーク・背側注意ネットワーク",
+   "connections": [
+    "inferiorparietal",
+    "superiortemporal",
+    "postcentral"
+   ]
+  },
+  "transversetemporal": {
+   "function": "横側頭回（Heschl回/BA41・42）。一次聴覚野（A1）。対側耳（両耳）からの音情報を受容。周波数局在（tonotopy）を持つ。",
+   "clinical": "障害時：両側障害で皮質聾（純音聴力は保たれるが音の意味理解不能）。片側は代償されやすい。",
+   "network": "一次聴覚ネットワーク",
+   "connections": [
+    "superiortemporal"
+   ]
+  },
+  "insula": {
+   "function": "島皮質。内受容感覚（心拍・呼吸・痛みなどの身体内部感覚）・情動統合・言語（発語失行）・嗜癖・共感に関与。前島皮質は自律神経統合の中枢。",
+   "clinical": "障害時：発語失行（前島皮質）・内受容感覚障害・嚥下障害の一部。島皮質梗塞は心臓自律神経障害・突然死リスクと関連。",
+   "network": "顕著性ネットワーク・辺縁系",
+   "connections": [
+    "precentral",
+    "superiortemporal",
+    "Amygdala"
+   ]
+  },
+  "Cerebellum-White-Matter": {
+   "function": "小脳の白質。小脳皮質と小脳核、脳幹・大脳皮質との線維連絡を担う。",
+   "clinical": "障害時：白質病変では小脳症状（測定障害・失調）が生じる。",
+   "network": "小脳ネットワーク",
+   "connections": [
+    "Cerebellum-Cortex",
+    "Brain-Stem"
+   ]
+  },
+  "Cerebellum-Cortex": {
+   "function": "小脳皮質。運動の協調・精密な時間的制御・バランス・運動学習（手続き記憶）に関与。認知機能への関与も報告（小脳認知感情症候群）。",
+   "clinical": "障害時：小脳性運動失調（測定障害・企図振戦・失調性歩行・眼振）。小脳認知感情症候群（Schmahmann症候群）。",
+   "network": "小脳ネットワーク・体性運動ネットワーク",
+   "connections": [
+    "Brain-Stem",
+    "Thalamus"
+   ]
+  },
+  "Thalamus": {
+   "function": "視床。感覚情報（痛覚・温度覚・触覚・視覚・聴覚）と運動情報の皮質への中継核。意識・注意・睡眠覚醒リズムの調節に関与。",
+   "clinical": "障害時：視床症候群（対側の感覚障害・視床痛・不随意運動）。傍正中視床梗塞で記憶障害・意識障害。",
+   "network": "体性感覚ネットワーク・視覚ネットワーク・聴覚ネットワーク",
+   "connections": [
+    "precentral",
+    "postcentral",
+    "Caudate"
+   ]
+  },
+  "Caudate": {
+   "function": "尾状核。大脳基底核の一部（線条体）。運動制御・認知機能（認知的柔軟性・報酬に基づく学習）に関与。視床との皮質-線条体-淡蒼球-視床ループの構成要素。",
+   "clinical": "障害時：ハンチントン病（萎縮）・脳卒中による認知症・強迫症状との関連。",
+   "network": "大脳基底核ネットワーク",
+   "connections": [
+    "Putamen",
+    "Thalamus",
+    "caudalmiddlefrontal"
+   ]
+  },
+  "Putamen": {
+   "function": "被殻。大脳基底核（線条体）。主に運動制御・運動学習・習慣形成に関与。皮質からの入力を受け、淡蒼球・黒質へ出力。",
+   "clinical": "障害時：パーキンソン病関連回路の障害・片側バリズム（対側視床下核障害と合わせて）。",
+   "network": "大脳基底核ネットワーク",
+   "connections": [
+    "Pallidum",
+    "Caudate",
+    "Thalamus"
+   ]
+  },
+  "Pallidum": {
+   "function": "淡蒼球。大脳基底核の主要出力核。抑制性出力（GABA性）で視床・脳幹を制御。運動の開始・抑制のバランスに関与。",
+   "clinical": "障害時：ウィルソン病・肝性脳症・一酸化炭素中毒で変性しやすい。舞踏運動・ジストニアとの関連。",
+   "network": "大脳基底核ネットワーク",
+   "connections": [
+    "Putamen",
+    "Thalamus",
+    "Brain-Stem"
+   ]
+  },
+  "Hippocampus": {
+   "function": "海馬。新規エピソード記憶の形成・空間ナビゲーション（場所細胞・グリッド細胞）に不可欠。短期記憶から長期記憶への固定化（記憶の固定化）を担う。",
+   "clinical": "障害時：前向性健忘（新規記憶形成障害）。両側障害でH.M.症例のような重篤な健忘。アルツハイマー病・側頭葉てんかんで早期から障害。",
+   "network": "デフォルトモードネットワーク・記憶ネットワーク",
+   "connections": [
+    "entorhinal",
+    "parahippocampal",
+    "Amygdala"
+   ]
+  },
+  "Amygdala": {
+   "function": "扁桃体。情動処理（特に恐怖・不安）・情動的記憶の強化・社会的刺激の認識（表情など）に関与。自律神経反応の調節。",
+   "clinical": "障害時：Klüver-Bucy症候群（両側障害：感情鈍麻・口唇傾向・恐怖消失）。PTSDでの過活動・萎縮。",
+   "network": "辺縁系・情動ネットワーク",
+   "connections": [
+    "Hippocampus",
+    "entorhinal",
+    "insula"
+   ]
+  },
+  "Brain-Stem": {
+   "function": "脳幹（中脳・橋・延髄）。意識の維持（網様体賦活系）・脳神経核（動眼・三叉・顔面・迷走など）・呼吸・循環の自律神経中枢を含む。",
+   "clinical": "障害時：脳幹梗塞（Wallenberg症候群・Weber症候群など）・意識障害・脳神経麻痺・呼吸障害。脳死判定の基準部位。",
+   "network": "覚醒・自律神経ネットワーク",
+   "connections": [
+    "Cerebellum-Cortex",
+    "Thalamus",
+    "Pallidum"
+   ]
+  }
  },
- "caudalmiddlefrontal": {
-  "function": "中前頭回後部。背外側前頭前野（DLPFC）の一部。ワーキングメモリ・認知的柔軟性・実行機能を担う。",
-  "clinical": "障害時：ワーキングメモリ障害、遂行機能障害。左半球障害で非流暢性失語を伴うことがある。",
-  "network": "実行制御ネットワーク・前頭頭頂ネットワーク",
-  "connections": [
-   "rostralmiddlefrontal",
-   "superiorfrontal",
-   "inferiorparietal"
-  ]
- },
- "cuneus": {
-  "function": "後頭葉内側面の楔形皮質。一次視覚野（V1）に隣接し、視野の上半分の視覚情報処理に関与。",
-  "clinical": "障害時：下側の視野欠損（下四半盲）。両側障害で上視野の皮質盲。",
-  "network": "視覚ネットワーク",
-  "connections": [
-   "pericalcarine",
-   "lingual",
-   "lateraloccipital"
-  ]
- },
- "entorhinal": {
-  "function": "海馬への情報の入出力ゲートとして機能。嗅内皮質は海馬-新皮質間の情報変換の中継点であり、エピソード記憶・空間記憶の形成に不可欠。",
-  "clinical": "障害時：記憶障害（特に新規記憶形成）。アルツハイマー病では最早期に萎縮する領域の一つ。",
-  "network": "デフォルトモードネットワーク・記憶ネットワーク",
-  "connections": [
-   "Hippocampus",
-   "parahippocampal",
-   "Amygdala"
-  ]
- },
- "fusiform": {
-  "function": "側頭葉下面の紡錘状回。顔認識（右優位）・文字認識（左優位：視覚語形野）・物体カテゴリー認識に関与。",
-  "clinical": "障害時：相貌失認（右側障害）、純粋失読（左側障害）、視覚物体失認。",
-  "network": "腹側視覚ストリーム",
-  "connections": [
-   "inferiortemporal",
-   "parahippocampal",
-   "lateraloccipital"
-  ]
- },
- "inferiorparietal": {
-  "function": "下頭頂小葉（縁上回・角回を含む）。空間認知・道具使用・注意・言語（角回：意味処理）に関与。",
-  "clinical": "障害時：左側障害で観念運動失行・失算・失読失書（Gerstmann症候群）。右側障害で半側空間無視。",
-  "network": "背側注意ネットワーク・言語ネットワーク",
-  "connections": [
-   "superiorparietal",
-   "supramarginal",
-   "superiortemporal"
-  ]
- },
- "inferiortemporal": {
-  "function": "下側頭回。腹側視覚処理ストリームの一部。高次視覚カテゴリー（動物・道具など）の認識に関与。",
-  "clinical": "障害時：視覚物体失認・相貌失認の一部。意味記憶の障害。",
-  "network": "腹側視覚ストリーム",
-  "connections": [
-   "fusiform",
-   "middletemporal",
-   "lateraloccipital"
-  ]
- },
- "isthmuscingulate": {
-  "function": "帯状回の峡部。後帯状皮質と海馬傍回を連絡する移行領域。記憶と空間ナビゲーションの統合に関与。",
-  "clinical": "障害時：記憶障害・空間見当識障害。デフォルトモードネットワークの一部として機能低下は認知症早期から観察。",
-  "network": "デフォルトモードネットワーク",
-  "connections": [
-   "posteriorcingulate",
-   "parahippocampal",
-   "Hippocampus"
-  ]
- },
- "lateraloccipital": {
-  "function": "後頭葉外側面。背側・腹側視覚ストリームの統合部位。形状・物体認識、動体視に関与。",
-  "clinical": "障害時：視覚物体失認・視野欠損。",
-  "network": "視覚ネットワーク",
-  "connections": [
-   "cuneus",
-   "fusiform",
-   "inferiortemporal"
-  ]
- },
- "lateralorbitofrontal": {
-  "function": "外側眼窩前頭皮質。報酬価値の評価・意思決定・情動調節・社会的判断に関与。扁桃体との強い連絡を持つ。",
-  "clinical": "障害時：衝動制御障害・脱抑制・社会的判断力の低下。前頭葉症状の一型。",
-  "network": "辺縁系・報酬ネットワーク",
-  "connections": [
-   "medialorbitofrontal",
-   "Amygdala",
-   "parsorbitalis"
-  ]
- },
- "lingual": {
-  "function": "舌状回。一次視覚野と腹側視覚ストリームの中間。色処理・視覚的形状認識・夢（視覚的内容）に関与。",
-  "clinical": "障害時：色認識障害（大脳性色覚異常）・視覚失認の一部。",
-  "network": "視覚ネットワーク",
-  "connections": [
-   "pericalcarine",
-   "cuneus",
-   "fusiform"
-  ]
- },
- "medialorbitofrontal": {
-  "function": "内側眼窩前頭皮質。報酬の主観的価値評価・情動学習・意思決定に関与。ソマティックマーカー仮説の中核領域。",
-  "clinical": "障害時：意思決定障害（リスク評価不全）・社会行動障害・脱抑制。vmPFC損傷症例（Phineas Gage等）で古くから知られる。",
-  "network": "デフォルトモードネットワーク・報酬ネットワーク",
-  "connections": [
-   "lateralorbitofrontal",
-   "Amygdala",
-   "rostralanteriorcingulate"
-  ]
- },
- "middletemporal": {
-  "function": "中側頭回。言語処理（意味記憶・語彙アクセス）・概念処理・運動観察に関与。左半球優位。",
-  "clinical": "障害時：語義失語（アノミア）・意味記憶障害。意味性認知症では進行性に萎縮。",
-  "network": "言語ネットワーク・腹側注意ネットワーク",
-  "connections": [
-   "superiortemporal",
-   "inferiortemporal",
-   "inferiorparietal"
-  ]
- },
- "parahippocampal": {
-  "function": "海馬傍回。場所・文脈・シーン記憶に関与（海馬傍回場所領域：PPA）。海馬への入力路として機能。",
-  "clinical": "障害時：地誌的障害・場所認識障害・エピソード記憶障害。アルツハイマー病早期から萎縮。",
-  "network": "デフォルトモードネットワーク・記憶ネットワーク",
-  "connections": [
-   "Hippocampus",
-   "entorhinal",
-   "isthmuscingulate"
-  ]
- },
- "paracentral": {
-  "function": "中心傍小葉。中心前回・中心後回の内側面。下肢の運動（皮質脊髄路）・体性感覚に関与。排尿・排便の随意制御にも関与。",
-  "clinical": "障害時：対側下肢の運動麻痺・感覚障害。両側障害で排尿障害（傍矢状面髄膜腫等）。",
-  "network": "体性運動ネットワーク",
-  "connections": [
-   "precentral",
-   "postcentral",
-   "superiorfrontal"
-  ]
- },
- "parsopercularis": {
-  "function": "弁蓋部。Broca野（44野）の主要部。音韻処理・構文処理・言語産生に関与。左半球優位。",
-  "clinical": "障害時：Broca失語（非流暢性失語）・発語失行。左側優位半球での障害で明著。",
-  "network": "言語ネットワーク",
-  "connections": [
-   "parstriangularis",
-   "precentral",
-   "superiortemporal"
-  ]
- },
- "parsorbitalis": {
-  "function": "眼窩部。下前頭回腹側部。言語的意味処理・作業記憶・社会認知に関与。",
-  "clinical": "障害時：言語の意味理解障害・社会的認知の一部障害。",
-  "network": "言語ネットワーク",
-  "connections": [
-   "parsopercularis",
-   "parstriangularis",
-   "lateralorbitofrontal"
-  ]
- },
- "parstriangularis": {
-  "function": "三角部。Broca野（45野）。意味処理・語彙選択・作業記憶・音楽処理に関与。左半球優位。",
-  "clinical": "障害時：失語（特に語彙選択の困難）・意味処理障害。",
-  "network": "言語ネットワーク",
-  "connections": [
-   "parsopercularis",
-   "parsorbitalis",
-   "rostralmiddlefrontal"
-  ]
- },
- "pericalcarine": {
-  "function": "鳥距溝周囲皮質。一次視覚野（V1/BA17）そのもの。対側の視野の網膜マップ（retinotopic map）を持つ。",
-  "clinical": "障害時：同名半盲（対側視野欠損）。黄斑回避が特徴。後大脳動脈梗塞で生じる。",
-  "network": "一次視覚ネットワーク",
-  "connections": [
-   "cuneus",
-   "lingual",
-   "lateraloccipital"
-  ]
- },
- "postcentral": {
-  "function": "中心後回。一次体性感覚野（S1/BA3,1,2）。対側の身体からの触覚・位置覚・温痛覚情報を受容し処理。体部位局在あり。",
-  "clinical": "障害時：対側の感覚障害（位置覚・識別覚が主）。皮質感覚障害（立体認知覚障害など）。",
-  "network": "体性感覚ネットワーク",
-  "connections": [
-   "precentral",
-   "superiorparietal",
-   "paracentral"
-  ]
- },
- "posteriorcingulate": {
-  "function": "後帯状皮質（PCC）。デフォルトモードネットワーク（DMN）の中核。自伝的記憶・自己参照処理・マインドワンダリングに関与。安静時に最も代謝活性が高い領域の一つ。",
-  "clinical": "障害時：記憶障害・注意障害。アルツハイマー病でFDG-PETの代謝低下が早期からみられる。",
-  "network": "デフォルトモードネットワーク",
-  "connections": [
-   "precuneus",
-   "isthmuscingulate",
-   "medialorbitofrontal"
-  ]
- },
- "precentral": {
-  "function": "中心前回。一次運動野（M1/BA4）。対側の随意運動を制御。皮質脊髄路・皮質核路の起源。上肢（手）の支配野が最大（ホムンクルス）。",
-  "clinical": "障害時：対側の運動麻痺（中枢性）。上肢遠位部が最も影響を受けやすい。中大脳動脈梗塞で生じる。",
-  "network": "体性運動ネットワーク",
-  "connections": [
-   "postcentral",
-   "paracentral",
-   "caudalmiddlefrontal"
-  ]
- },
- "precuneus": {
-  "function": "楔前部。頭頂葉内側面。デフォルトモードネットワークの中核。自己意識・エピソード記憶想起・視空間イメージ・意識的経験に関与。",
-  "clinical": "障害時：記憶障害・自己意識の変容。意識障害（植物状態）でのDMN機能低下の重要部位。",
-  "network": "デフォルトモードネットワーク",
-  "connections": [
-   "posteriorcingulate",
-   "superiorparietal",
-   "isthmuscingulate"
-  ]
- },
- "rostralanteriorcingulate": {
-  "function": "吻側前帯状皮質（rACC）。情動処理・共感・痛みの情動的側面・うつ病の病態に深く関与。扁桃体との強い連絡。",
-  "clinical": "障害時・機能変容：うつ病・PTSD・不安障害での機能異常。深部脳刺激（DBS）の標的部位（治療抵抗性うつ）。",
-  "network": "辺縁系・情動ネットワーク",
-  "connections": [
-   "caudalanteriorcingulate",
-   "medialorbitofrontal",
-   "Amygdala"
-  ]
- },
- "rostralmiddlefrontal": {
-  "function": "吻側中前頭回。DLPFC前部・前頭極に近い領域。計画・抽象的推論・認知的柔軟性・メタ認知に関与。",
-  "clinical": "障害時：遂行機能障害・計画立案困難・認知的柔軟性の低下。",
-  "network": "実行制御ネットワーク",
-  "connections": [
-   "caudalmiddlefrontal",
-   "superiorfrontal",
-   "parstriangularis"
-  ]
- },
- "superiorfrontal": {
-  "function": "上前頭回。補足運動野（SMA）を含む。運動の計画・開始・シーケンス制御・遂行機能に関与。",
-  "clinical": "障害時：運動開始の困難（無動）・遂行機能障害。両側SMA障害で超皮質性運動失語・失行。",
-  "network": "実行制御ネットワーク・体性運動ネットワーク",
-  "connections": [
-   "precentral",
-   "rostralmiddlefrontal",
-   "paracentral"
-  ]
- },
- "superiorparietal": {
-  "function": "上頭頂小葉（BA5・7）。背側視覚ストリームの終着点。視覚誘導性の到達・把握運動・空間的注意の制御に関与。",
-  "clinical": "障害時：視覚性失調・空間的注意障害。左側障害で観念運動失行の一部。",
-  "network": "背側注意ネットワーク・体性感覚ネットワーク",
-  "connections": [
-   "inferiorparietal",
-   "postcentral",
-   "precuneus"
-  ]
- },
- "superiortemporal": {
-  "function": "上側頭回。聴覚連合野・Wernicke野（BA22）を含む。音声言語理解・聴覚処理・社会認知（Theory of Mind）に関与。左半球優位。",
-  "clinical": "障害時：Wernicke失語（流暢性失語・理解障害）。社会的認知障害（自閉スペクトラム症との関連）。",
-  "network": "言語ネットワーク・聴覚ネットワーク",
-  "connections": [
-   "middletemporal",
-   "supramarginal"
-  ]
- },
- "supramarginal": {
-  "function": "縁上回（BA40）。言語の音韻的短期記憶・音韻ループ（ワーキングメモリ）・体性感覚と視覚の統合・道具操作に関与。",
-  "clinical": "障害時：伝導失語（復唱障害）・観念運動失行（左側）。",
-  "network": "言語ネットワーク・背側注意ネットワーク",
-  "connections": [
-   "inferiorparietal",
-   "superiortemporal",
-   "postcentral"
-  ]
- },
- "transversetemporal": {
-  "function": "横側頭回（Heschl回/BA41・42）。一次聴覚野（A1）。対側耳（両耳）からの音情報を受容。周波数局在（tonotopy）を持つ。",
-  "clinical": "障害時：両側障害で皮質聾（純音聴力は保たれるが音の意味理解不能）。片側は代償されやすい。",
-  "network": "一次聴覚ネットワーク",
-  "connections": [
-   "superiortemporal"
-  ]
- },
- "insula": {
-  "function": "島皮質。内受容感覚（心拍・呼吸・痛みなどの身体内部感覚）・情動統合・言語（発語失行）・嗜癖・共感に関与。前島皮質は自律神経統合の中枢。",
-  "clinical": "障害時：発語失行（前島皮質）・内受容感覚障害・嚥下障害の一部。島皮質梗塞は心臓自律神経障害・突然死リスクと関連。",
-  "network": "顕著性ネットワーク・辺縁系",
-  "connections": [
-   "precentral",
-   "superiortemporal",
-   "Amygdala"
-  ]
- },
- "Cerebellum-White-Matter": {
-  "function": "小脳の白質。小脳皮質と小脳核、脳幹・大脳皮質との線維連絡を担う。",
-  "clinical": "障害時：白質病変では小脳症状（測定障害・失調）が生じる。",
-  "network": "小脳ネットワーク",
-  "connections": [
-   "Cerebellum-Cortex",
-   "Brain-Stem"
-  ]
- },
- "Cerebellum-Cortex": {
-  "function": "小脳皮質。運動の協調・精密な時間的制御・バランス・運動学習（手続き記憶）に関与。認知機能への関与も報告（小脳認知感情症候群）。",
-  "clinical": "障害時：小脳性運動失調（測定障害・企図振戦・失調性歩行・眼振）。小脳認知感情症候群（Schmahmann症候群）。",
-  "network": "小脳ネットワーク・体性運動ネットワーク",
-  "connections": [
-   "Brain-Stem",
-   "Thalamus"
-  ]
- },
- "Thalamus": {
-  "function": "視床。感覚情報（痛覚・温度覚・触覚・視覚・聴覚）と運動情報の皮質への中継核。意識・注意・睡眠覚醒リズムの調節に関与。",
-  "clinical": "障害時：視床症候群（対側の感覚障害・視床痛・不随意運動）。傍正中視床梗塞で記憶障害・意識障害。",
-  "network": "体性感覚ネットワーク・視覚ネットワーク・聴覚ネットワーク",
-  "connections": [
-   "precentral",
-   "postcentral",
-   "Caudate"
-  ]
- },
- "Caudate": {
-  "function": "尾状核。大脳基底核の一部（線条体）。運動制御・認知機能（認知的柔軟性・報酬に基づく学習）に関与。視床との皮質-線条体-淡蒼球-視床ループの構成要素。",
-  "clinical": "障害時：ハンチントン病（萎縮）・脳卒中による認知症・強迫症状との関連。",
-  "network": "大脳基底核ネットワーク",
-  "connections": [
-   "Putamen",
-   "Thalamus",
-   "caudalmiddlefrontal"
-  ]
- },
- "Putamen": {
-  "function": "被殻。大脳基底核（線条体）。主に運動制御・運動学習・習慣形成に関与。皮質からの入力を受け、淡蒼球・黒質へ出力。",
-  "clinical": "障害時：パーキンソン病関連回路の障害・片側バリズム（対側視床下核障害と合わせて）。",
-  "network": "大脳基底核ネットワーク",
-  "connections": [
-   "Pallidum",
-   "Caudate",
-   "Thalamus"
-  ]
- },
- "Pallidum": {
-  "function": "淡蒼球。大脳基底核の主要出力核。抑制性出力（GABA性）で視床・脳幹を制御。運動の開始・抑制のバランスに関与。",
-  "clinical": "障害時：ウィルソン病・肝性脳症・一酸化炭素中毒で変性しやすい。舞踏運動・ジストニアとの関連。",
-  "network": "大脳基底核ネットワーク",
-  "connections": [
-   "Putamen",
-   "Thalamus",
-   "Brain-Stem"
-  ]
- },
- "Hippocampus": {
-  "function": "海馬。新規エピソード記憶の形成・空間ナビゲーション（場所細胞・グリッド細胞）に不可欠。短期記憶から長期記憶への固定化（記憶の固定化）を担う。",
-  "clinical": "障害時：前向性健忘（新規記憶形成障害）。両側障害でH.M.症例のような重篤な健忘。アルツハイマー病・側頭葉てんかんで早期から障害。",
-  "network": "デフォルトモードネットワーク・記憶ネットワーク",
-  "connections": [
-   "entorhinal",
-   "parahippocampal",
-   "Amygdala"
-  ]
- },
- "Amygdala": {
-  "function": "扁桃体。情動処理（特に恐怖・不安）・情動的記憶の強化・社会的刺激の認識（表情など）に関与。自律神経反応の調節。",
-  "clinical": "障害時：Klüver-Bucy症候群（両側障害：感情鈍麻・口唇傾向・恐怖消失）。PTSDでの過活動・萎縮。",
-  "network": "辺縁系・情動ネットワーク",
-  "connections": [
-   "Hippocampus",
-   "entorhinal",
-   "insula"
-  ]
- },
- "Brain-Stem": {
-  "function": "脳幹（中脳・橋・延髄）。意識の維持（網様体賦活系）・脳神経核（動眼・三叉・顔面・迷走など）・呼吸・循環の自律神経中枢を含む。",
-  "clinical": "障害時：脳幹梗塞（Wallenberg症候群・Weber症候群など）・意識障害・脳神経麻痺・呼吸障害。脳死判定の基準部位。",
-  "network": "覚醒・自律神経ネットワーク",
-  "connections": [
-   "Cerebellum-Cortex",
-   "Thalamus",
-   "Pallidum"
-  ]
+ "tract": {
+  "AF": {
+   "description": "ブローカ野とウェルニッケ野をつなぐ言語処理に重要な経路です。",
+   "regions": {
+    "L": [
+     [
+      "A4",
+      100
+     ],
+     [
+      "TE1p",
+      100
+     ],
+     [
+      "STSvp",
+      100
+     ],
+     [
+      "6r",
+      100
+     ],
+     [
+      "44",
+      100
+     ],
+     [
+      "PBelt",
+      99
+     ],
+     [
+      "TE1m",
+      99
+     ],
+     [
+      "PHT",
+      99
+     ],
+     [
+      "IFJa",
+      99
+     ],
+     [
+      "RI",
+      99
+     ]
+    ],
+    "R": [
+     [
+      "PHT",
+      100
+     ],
+     [
+      "TPOJ2",
+      98
+     ],
+     [
+      "44",
+      98
+     ],
+     [
+      "TE1p",
+      97
+     ],
+     [
+      "FST",
+      97
+     ],
+     [
+      "p9-46v",
+      96
+     ],
+     [
+      "6r",
+      92
+     ],
+     [
+      "IFSp",
+      91
+     ],
+     [
+      "8C",
+      91
+     ],
+     [
+      "IFJa",
+      91
+     ]
+    ]
+   }
+  },
+  "C_FPH": {
+   "description": "前頭葉と海馬傍回を結ぶ帯状束の一部です。",
+   "regions": {
+    "L": [
+     [
+      "PreS",
+      100
+     ],
+     [
+      "RSC",
+      100
+     ],
+     [
+      "EC",
+      96
+     ],
+     [
+      "PHA1",
+      95
+     ],
+     [
+      "a32pr",
+      94
+     ],
+     [
+      "PeEc",
+      92
+     ],
+     [
+      "9m",
+      91
+     ],
+     [
+      "8BM",
+      90
+     ],
+     [
+      "V2",
+      89
+     ],
+     [
+      "p32pr",
+      88
+     ]
+    ],
+    "R": [
+     [
+      "RSC",
+      100
+     ],
+     [
+      "PreS",
+      99
+     ],
+     [
+      "v23ab",
+      97
+     ],
+     [
+      "d32",
+      97
+     ],
+     [
+      "POS1",
+      93
+     ],
+     [
+      "PHA1",
+      89
+     ],
+     [
+      "a32pr",
+      89
+     ],
+     [
+      "p24",
+      89
+     ],
+     [
+      "8BM",
+      86
+     ],
+     [
+      "PeEc",
+      85
+     ]
+    ]
+   }
+  },
+  "C_FP": {
+   "description": "前頭葉と頭頂葉を結ぶ帯状束の一部です。",
+   "regions": {
+    "L": [
+     [
+      "p32pr",
+      100
+     ],
+     [
+      "a24pr",
+      100
+     ],
+     [
+      "31pv",
+      100
+     ],
+     [
+      "31pd",
+      100
+     ],
+     [
+      "7m",
+      100
+     ],
+     [
+      "v23ab",
+      100
+     ],
+     [
+      "a32pr",
+      100
+     ],
+     [
+      "d32",
+      100
+     ],
+     [
+      "9m",
+      99
+     ],
+     [
+      "POS2",
+      98
+     ]
+    ],
+    "R": [
+     [
+      "31a",
+      100
+     ],
+     [
+      "23c",
+      100
+     ],
+     [
+      "p32pr",
+      100
+     ],
+     [
+      "a24pr",
+      100
+     ],
+     [
+      "p24pr",
+      100
+     ],
+     [
+      "33pr",
+      100
+     ],
+     [
+      "23d",
+      100
+     ],
+     [
+      "31pv",
+      100
+     ],
+     [
+      "31pd",
+      100
+     ],
+     [
+      "7m",
+      100
+     ]
+    ]
+   }
+  },
+  "IFOF": {
+   "description": "前頭葉と後頭葉を結ぶ連合線維です。視覚情報処理と意味処理に関与します。",
+   "regions": {
+    "L": [
+     [
+      "V3",
+      100
+     ],
+     [
+      "V2",
+      100
+     ],
+     [
+      "V1",
+      100
+     ],
+     [
+      "FOP5",
+      100
+     ],
+     [
+      "45",
+      100
+     ],
+     [
+      "AVI",
+      100
+     ],
+     [
+      "a10p",
+      100
+     ],
+     [
+      "a47r",
+      100
+     ],
+     [
+      "11l",
+      100
+     ],
+     [
+      "47l",
+      100
+     ]
+    ],
+    "R": [
+     [
+      "PoI1",
+      100
+     ],
+     [
+      "V4",
+      100
+     ],
+     [
+      "V3A",
+      100
+     ],
+     [
+      "V3",
+      100
+     ],
+     [
+      "V2",
+      100
+     ],
+     [
+      "V1",
+      100
+     ],
+     [
+      "AVI",
+      100
+     ],
+     [
+      "a10p",
+      100
+     ],
+     [
+      "a47r",
+      100
+     ],
+     [
+      "47l",
+      100
+     ]
+    ]
+   }
+  },
+  "ILF": {
+   "description": "側頭葉と後頭葉を結ぶ連合線維です。視覚的記憶や言語に関与します。",
+   "regions": {
+    "L": [
+     [
+      "TGd",
+      100
+     ],
+     [
+      "STSda",
+      100
+     ],
+     [
+      "STGa",
+      100
+     ],
+     [
+      "PoI1",
+      100
+     ],
+     [
+      "PI",
+      100
+     ],
+     [
+      "TA2",
+      100
+     ],
+     [
+      "52",
+      100
+     ],
+     [
+      "A5",
+      100
+     ],
+     [
+      "V4",
+      100
+     ],
+     [
+      "V3",
+      100
+     ]
+    ],
+    "R": [
+     [
+      "TGd",
+      100
+     ],
+     [
+      "STSda",
+      100
+     ],
+     [
+      "STGa",
+      100
+     ],
+     [
+      "PI",
+      100
+     ],
+     [
+      "V7",
+      100
+     ],
+     [
+      "V4",
+      100
+     ],
+     [
+      "V3A",
+      100
+     ],
+     [
+      "V3",
+      100
+     ],
+     [
+      "TF",
+      100
+     ],
+     [
+      "PeEc",
+      100
+     ]
+    ]
+   }
+  },
+  "SLF1": {
+   "description": "前頭葉上部と頭頂葉上部を結ぶ経路です。空間的注意に関与します。",
+   "regions": {
+    "L": [
+     [
+      "SCEF",
+      100
+     ],
+     [
+      "24dd",
+      100
+     ],
+     [
+      "31a",
+      100
+     ],
+     [
+      "23c",
+      100
+     ],
+     [
+      "p32pr",
+      100
+     ],
+     [
+      "24dv",
+      100
+     ],
+     [
+      "5mv",
+      100
+     ],
+     [
+      "PCV",
+      100
+     ],
+     [
+      "p24pr",
+      99
+     ],
+     [
+      "5m",
+      97
+     ]
+    ],
+    "R": [
+     [
+      "SCEF",
+      100
+     ],
+     [
+      "24dd",
+      100
+     ],
+     [
+      "23c",
+      100
+     ],
+     [
+      "p32pr",
+      100
+     ],
+     [
+      "24dv",
+      100
+     ],
+     [
+      "5mv",
+      100
+     ],
+     [
+      "PCV",
+      100
+     ],
+     [
+      "p24pr",
+      99
+     ],
+     [
+      "5m",
+      98
+     ],
+     [
+      "31a",
+      98
+     ]
+    ]
+   }
+  },
+  "UF": {
+   "description": "前頭葉と側頭葉を結ぶ経路です。情動記憶に関与します。",
+   "regions": {
+    "L": [
+     [
+      "TGd",
+      100
+     ],
+     [
+      "STGa",
+      100
+     ],
+     [
+      "Pir",
+      100
+     ],
+     [
+      "47s",
+      100
+     ],
+     [
+      "AAIC",
+      99
+     ],
+     [
+      "PI",
+      98
+     ],
+     [
+      "pOFC",
+      98
+     ],
+     [
+      "11l",
+      97
+     ],
+     [
+      "PoI1",
+      95
+     ],
+     [
+      "PeEc",
+      95
+     ]
+    ],
+    "R": [
+     [
+      "TGd",
+      100
+     ],
+     [
+      "Pir",
+      100
+     ],
+     [
+      "STGa",
+      99
+     ],
+     [
+      "PoI1",
+      93
+     ],
+     [
+      "47s",
+      92
+     ],
+     [
+      "10pp",
+      91
+     ],
+     [
+      "PeEc",
+      87
+     ],
+     [
+      "PI",
+      84
+     ],
+     [
+      "AAIC",
+      81
+     ],
+     [
+      "11l",
+      80
+     ]
+    ]
+   }
+  },
+  "C_PHP": {
+   "description": "海馬傍回と頭頂葉を結ぶ帯状束の一部です。",
+   "regions": {
+    "L": [
+     [
+      "PHA1",
+      100
+     ],
+     [
+      "PreS",
+      100
+     ],
+     [
+      "PeEc",
+      100
+     ],
+     [
+      "POS2",
+      100
+     ],
+     [
+      "RSC",
+      100
+     ],
+     [
+      "EC",
+      99
+     ],
+     [
+      "V2",
+      97
+     ],
+     [
+      "DVT",
+      97
+     ],
+     [
+      "Hippocampus",
+      92
+     ],
+     [
+      "7Pm",
+      91
+     ]
+    ],
+    "R": [
+     [
+      "PHA1",
+      100
+     ],
+     [
+      "PreS",
+      100
+     ],
+     [
+      "PeEc",
+      100
+     ],
+     [
+      "DVT",
+      100
+     ],
+     [
+      "POS2",
+      100
+     ],
+     [
+      "POS1",
+      100
+     ],
+     [
+      "Hippocampus",
+      99
+     ],
+     [
+      "V2",
+      98
+     ],
+     [
+      "7m",
+      98
+     ],
+     [
+      "PHA2",
+      97
+     ]
+    ]
+   }
+  },
+  "C_PH": {
+   "description": "海馬傍回に沿って走行する帯状束の一部です。",
+   "regions": {
+    "L": [
+     [
+      "PHA1",
+      100
+     ],
+     [
+      "PreS",
+      100
+     ],
+     [
+      "Hippocampus",
+      100
+     ],
+     [
+      "PeEc",
+      100
+     ],
+     [
+      "EC",
+      99
+     ],
+     [
+      "V2",
+      96
+     ],
+     [
+      "PHA2",
+      95
+     ],
+     [
+      "RSC",
+      95
+     ],
+     [
+      "TGd",
+      82
+     ],
+     [
+      "PHA3",
+      82
+     ]
+    ],
+    "R": [
+     [
+      "PHA1",
+      100
+     ],
+     [
+      "PreS",
+      100
+     ],
+     [
+      "Hippocampus",
+      100
+     ],
+     [
+      "PeEc",
+      100
+     ],
+     [
+      "EC",
+      100
+     ],
+     [
+      "RSC",
+      93
+     ],
+     [
+      "PHA2",
+      88
+     ],
+     [
+      "V2",
+      86
+     ],
+     [
+      "TGv",
+      84
+     ],
+     [
+      "ProS",
+      80
+     ]
+    ]
+   }
+  },
+  "C_PO": {
+   "description": "傍嗅皮質領域を通る帯状束の一部です。"
+  },
+  "EMC": {
+   "description": "島皮質の外側にある白質線維の層です。"
+  },
+  "FAT": {
+   "description": "下前頭回と補足運動野を結ぶ経路です。言語機能に関与します。",
+   "regions": {
+    "L": [
+     [
+      "FOP4",
+      100
+     ],
+     [
+      "6r",
+      100
+     ],
+     [
+      "44",
+      100
+     ],
+     [
+      "6v",
+      100
+     ],
+     [
+      "SFL",
+      100
+     ],
+     [
+      "6ma",
+      100
+     ],
+     [
+      "6a",
+      99
+     ],
+     [
+      "IFJa",
+      98
+     ],
+     [
+      "s6-8",
+      98
+     ],
+     [
+      "8BL",
+      97
+     ]
+    ],
+    "R": [
+     [
+      "6r",
+      100
+     ],
+     [
+      "44",
+      100
+     ],
+     [
+      "s6-8",
+      100
+     ],
+     [
+      "6ma",
+      100
+     ],
+     [
+      "SFL",
+      99
+     ],
+     [
+      "6a",
+      99
+     ],
+     [
+      "6v",
+      98
+     ],
+     [
+      "IFJa",
+      94
+     ],
+     [
+      "8BL",
+      91
+     ],
+     [
+      "i6-8",
+      90
+     ]
+    ]
+   }
+  },
+  "MdLF": {
+   "description": "側頭葉と頭頂葉を結ぶ経路です。言語と注意に関与します。",
+   "regions": {
+    "L": [
+     [
+      "MBelt",
+      100
+     ],
+     [
+      "TA2",
+      99
+     ],
+     [
+      "52",
+      99
+     ],
+     [
+      "A4",
+      99
+     ],
+     [
+      "PBelt",
+      99
+     ],
+     [
+      "VIP",
+      99
+     ],
+     [
+      "A5",
+      98
+     ],
+     [
+      "LBelt",
+      97
+     ],
+     [
+      "A1",
+      97
+     ],
+     [
+      "PI",
+      93
+     ]
+    ],
+    "R": [
+     [
+      "MBelt",
+      100
+     ],
+     [
+      "A4",
+      100
+     ],
+     [
+      "PBelt",
+      100
+     ],
+     [
+      "LBelt",
+      100
+     ],
+     [
+      "A1",
+      100
+     ],
+     [
+      "VIP",
+      98
+     ],
+     [
+      "LIPv",
+      97
+     ],
+     [
+      "7AL",
+      96
+     ],
+     [
+      "52",
+      95
+     ],
+     [
+      "MIP",
+      95
+     ]
+    ]
+   }
+  },
+  "PAT": {
+   "description": "頭頂葉内の垂直に走行する経路です。空間認知に関与します。",
+   "regions": {
+    "L": [
+     [
+      "TE1p",
+      100
+     ],
+     [
+      "PHT",
+      100
+     ],
+     [
+      "PH",
+      100
+     ],
+     [
+      "PGi",
+      100
+     ],
+     [
+      "PFm",
+      100
+     ],
+     [
+      "TPOJ2",
+      99
+     ],
+     [
+      "FST",
+      99
+     ],
+     [
+      "PGs",
+      99
+     ],
+     [
+      "STSvp",
+      98
+     ],
+     [
+      "TPOJ1",
+      97
+     ]
+    ],
+    "R": [
+     [
+      "TE1p",
+      100
+     ],
+     [
+      "TPOJ2",
+      100
+     ],
+     [
+      "PHT",
+      100
+     ],
+     [
+      "TPOJ3",
+      100
+     ],
+     [
+      "FST",
+      100
+     ],
+     [
+      "MST",
+      100
+     ],
+     [
+      "PGp",
+      100
+     ],
+     [
+      "PGi",
+      100
+     ],
+     [
+      "PFm",
+      100
+     ],
+     [
+      "TPOJ1",
+      100
+     ]
+    ]
+   }
+  },
+  "SLF2": {
+   "description": "前頭葉中部と頭頂葉を結ぶ経路です。空間的注意に関与します。",
+   "regions": {
+    "L": [
+     [
+      "PFm",
+      100
+     ],
+     [
+      "IP2",
+      100
+     ],
+     [
+      "2",
+      100
+     ],
+     [
+      "8Av",
+      100
+     ],
+     [
+      "55b",
+      100
+     ],
+     [
+      "6d",
+      100
+     ],
+     [
+      "FEF",
+      100
+     ],
+     [
+      "1",
+      100
+     ],
+     [
+      "3a",
+      100
+     ],
+     [
+      "3b",
+      100
+     ]
+    ],
+    "R": [
+     [
+      "PFm",
+      100
+     ],
+     [
+      "IP2",
+      100
+     ],
+     [
+      "55b",
+      100
+     ],
+     [
+      "4",
+      100
+     ],
+     [
+      "PGs",
+      99
+     ],
+     [
+      "7PC",
+      99
+     ],
+     [
+      "8Av",
+      99
+     ],
+     [
+      "6v",
+      99
+     ],
+     [
+      "FEF",
+      99
+     ],
+     [
+      "6d",
+      97
+     ]
+    ]
+   }
+  },
+  "SLF3": {
+   "description": "前頭葉下部と頭頂葉下部を結ぶ経路です。言語機能に関与します。",
+   "regions": {
+    "L": [
+     [
+      "PF",
+      100
+     ],
+     [
+      "PFop",
+      100
+     ],
+     [
+      "OP4",
+      100
+     ],
+     [
+      "43",
+      100
+     ],
+     [
+      "6r",
+      99
+     ],
+     [
+      "6v",
+      99
+     ],
+     [
+      "PFcm",
+      99
+     ],
+     [
+      "3a",
+      99
+     ],
+     [
+      "4",
+      99
+     ],
+     [
+      "PFm",
+      98
+     ]
+    ],
+    "R": [
+     [
+      "PFm",
+      100
+     ],
+     [
+      "IP2",
+      100
+     ],
+     [
+      "6r",
+      100
+     ],
+     [
+      "6v",
+      100
+     ],
+     [
+      "PFt",
+      100
+     ],
+     [
+      "PF",
+      100
+     ],
+     [
+      "OP4",
+      100
+     ],
+     [
+      "43",
+      100
+     ],
+     [
+      "3a",
+      100
+     ],
+     [
+      "4",
+      100
+     ]
+    ]
+   }
+  },
+  "VOF": {
+   "description": "後頭葉内を垂直に走行する経路です。視覚情報処理に関与します。",
+   "regions": {
+    "L": [
+     [
+      "LO2",
+      100
+     ],
+     [
+      "LO1",
+      100
+     ],
+     [
+      "V3CD",
+      100
+     ],
+     [
+      "V3B",
+      100
+     ],
+     [
+      "V4",
+      100
+     ],
+     [
+      "PGp",
+      99
+     ],
+     [
+      "V3",
+      99
+     ],
+     [
+      "V3A",
+      97
+     ],
+     [
+      "IP0",
+      96
+     ],
+     [
+      "V7",
+      96
+     ]
+    ],
+    "R": [
+     [
+      "LO1",
+      100
+     ],
+     [
+      "V3CD",
+      100
+     ],
+     [
+      "V4",
+      100
+     ],
+     [
+      "LO2",
+      99
+     ],
+     [
+      "V3",
+      99
+     ],
+     [
+      "V3B",
+      98
+     ],
+     [
+      "V7",
+      98
+     ],
+     [
+      "V3A",
+      98
+     ],
+     [
+      "PIT",
+      96
+     ],
+     [
+      "IP0",
+      94
+     ]
+    ]
+   }
+  },
+  "CST": {
+   "description": "一次運動野から脊髄への主要な運動情報伝達経路です。",
+   "regions": {
+    "L": [
+     [
+      "6mp",
+      100
+     ],
+     [
+      "6d",
+      100
+     ],
+     [
+      "4",
+      100
+     ],
+     [
+      "6ma",
+      99
+     ],
+     [
+      "3a",
+      99
+     ],
+     [
+      "3b",
+      98
+     ],
+     [
+      "1",
+      90
+     ],
+     [
+      "SCEF",
+      89
+     ],
+     [
+      "6a",
+      88
+     ]
+    ],
+    "R": [
+     [
+      "6mp",
+      100
+     ],
+     [
+      "4",
+      100
+     ],
+     [
+      "6d",
+      99
+     ],
+     [
+      "3a",
+      99
+     ],
+     [
+      "6ma",
+      97
+     ],
+     [
+      "3b",
+      91
+     ]
+    ]
+   }
+  },
+  "OR": {
+   "description": "外側膝状体から一次視覚野への視覚情報伝達経路です。",
+   "regions": {
+    "L": [
+     [
+      "V2",
+      100
+     ],
+     [
+      "V1",
+      100
+     ],
+     [
+      "V3",
+      97
+     ],
+     [
+      "V3A",
+      82
+     ]
+    ],
+    "R": [
+     [
+      "V2",
+      100
+     ],
+     [
+      "V1",
+      100
+     ],
+     [
+      "V3",
+      98
+     ]
+    ]
+   }
+  },
+  "AR": {
+   "description": "内側膝状体から一次聴覚野への聴覚情報伝達経路です。"
+  },
+  "CBT": {
+   "description": "大脳皮質と脳幹の運動核を結ぶ経路です。顔面や口腔の運動を制御します。",
+   "regions": {
+    "L": [
+     [
+      "6r",
+      98
+     ],
+     [
+      "6v",
+      96
+     ],
+     [
+      "43",
+      94
+     ],
+     [
+      "4",
+      88
+     ]
+    ],
+    "R": [
+     [
+      "6v",
+      100
+     ],
+     [
+      "6r",
+      99
+     ],
+     [
+      "43",
+      98
+     ],
+     [
+      "4",
+      85
+     ]
+    ]
+   }
+  },
+  "CPT_F": {
+   "description": "前頭葉と橋を結ぶ経路です。運動情報を小脳に伝達します。"
+  },
+  "CPT_P": {
+   "description": "頭頂葉と橋を結ぶ経路です。感覚情報を小脳に伝達します。"
+  },
+  "CPT_O": {
+   "description": "後頭葉と橋を結ぶ経路です。視覚情報を小脳に伝達します。"
+  },
+  "CS_A": {
+   "description": "前頭葉と線条体前部を結ぶ経路です。運動制御に関与します。",
+   "regions": {
+    "L": [
+     [
+      "a9-46v",
+      100
+     ],
+     [
+      "10pp",
+      100
+     ],
+     [
+      "p10p",
+      100
+     ],
+     [
+      "a10p",
+      100
+     ],
+     [
+      "a47r",
+      100
+     ],
+     [
+      "47l",
+      100
+     ],
+     [
+      "45",
+      99
+     ],
+     [
+      "10d",
+      99
+     ],
+     [
+      "p47r",
+      99
+     ],
+     [
+      "9a",
+      98
+     ]
+    ],
+    "R": [
+     [
+      "45",
+      100
+     ],
+     [
+      "9a",
+      100
+     ],
+     [
+      "p47r",
+      100
+     ],
+     [
+      "10pp",
+      100
+     ],
+     [
+      "p10p",
+      100
+     ],
+     [
+      "a10p",
+      100
+     ],
+     [
+      "a47r",
+      100
+     ],
+     [
+      "IFSa",
+      99
+     ],
+     [
+      "10d",
+      99
+     ],
+     [
+      "9p",
+      97
+     ]
+    ]
+   }
+  },
+  "CS_S": {
+   "description": "運動前野と線条体上部を結ぶ経路です。運動計画に関与します。",
+   "regions": {
+    "L": [
+     [
+      "SFL",
+      100
+     ],
+     [
+      "6mp",
+      100
+     ],
+     [
+      "6ma",
+      100
+     ],
+     [
+      "6d",
+      100
+     ],
+     [
+      "1",
+      100
+     ],
+     [
+      "3b",
+      100
+     ],
+     [
+      "4",
+      100
+     ],
+     [
+      "8BL",
+      99
+     ],
+     [
+      "2",
+      98
+     ],
+     [
+      "6a",
+      98
+     ]
+    ],
+    "R": [
+     [
+      "2",
+      100
+     ],
+     [
+      "8BL",
+      100
+     ],
+     [
+      "SFL",
+      100
+     ],
+     [
+      "6ma",
+      100
+     ],
+     [
+      "1",
+      100
+     ],
+     [
+      "3b",
+      100
+     ],
+     [
+      "4",
+      100
+     ],
+     [
+      "6r",
+      99
+     ],
+     [
+      "6mp",
+      99
+     ],
+     [
+      "6d",
+      99
+     ]
+    ]
+   }
+  },
+  "CS_P": {
+   "description": "頭頂葉と線条体後部を結ぶ経路です。感覚運動統合に関与します。",
+   "regions": {
+    "L": [
+     [
+      "V1",
+      99
+     ],
+     [
+      "VIP",
+      99
+     ],
+     [
+      "V2",
+      98
+     ],
+     [
+      "7AL",
+      98
+     ],
+     [
+      "7PL",
+      96
+     ],
+     [
+      "V3",
+      92
+     ],
+     [
+      "DVT",
+      92
+     ],
+     [
+      "IPS1",
+      90
+     ],
+     [
+      "7Am",
+      90
+     ],
+     [
+      "V6A",
+      89
+     ]
+    ],
+    "R": [
+     [
+      "V6A",
+      100
+     ],
+     [
+      "V3A",
+      100
+     ],
+     [
+      "V3",
+      100
+     ],
+     [
+      "V6",
+      100
+     ],
+     [
+      "MIP",
+      99
+     ],
+     [
+      "VIP",
+      99
+     ],
+     [
+      "7AL",
+      99
+     ],
+     [
+      "V2",
+      98
+     ],
+     [
+      "V1",
+      98
+     ],
+     [
+      "IPS1",
+      95
+     ]
+    ]
+   }
+  },
+  "DRTT": {
+   "description": "小脳歯状核から視床への経路です。運動調節に関与します。"
+  },
+  "F": {
+   "description": "海馬と乳頭体を結ぶ経路です。記憶形成に重要な役割を果たします。",
+   "regions": {
+    "L": [
+     [
+      "Hippocampus",
+      98
+     ]
+    ],
+    "R": [
+     [
+      "Hippocampus",
+      97
+     ]
+    ]
+   }
+  },
+  "ML": {
+   "description": "後索核から視床への触覚・固有感覚の伝達経路です。"
+  },
+  "RST": {
+   "description": "脳幹網様体から脊髄への経路です。姿勢制御に関与します。"
+  },
+  "TR_A": {
+   "description": "視床と前頭葉を結ぶ経路です。高次認知機能に関与します。",
+   "regions": {
+    "L": [
+     [
+      "a10p",
+      100
+     ],
+     [
+      "a47r",
+      100
+     ],
+     [
+      "9a",
+      99
+     ],
+     [
+      "10d",
+      99
+     ],
+     [
+      "p10p",
+      99
+     ],
+     [
+      "p47r",
+      98
+     ],
+     [
+      "a9-46v",
+      97
+     ],
+     [
+      "9p",
+      96
+     ],
+     [
+      "8BL",
+      95
+     ],
+     [
+      "10pp",
+      95
+     ]
+    ],
+    "R": [
+     [
+      "p10p",
+      100
+     ],
+     [
+      "8BL",
+      99
+     ],
+     [
+      "9a",
+      99
+     ],
+     [
+      "p47r",
+      99
+     ],
+     [
+      "a10p",
+      99
+     ],
+     [
+      "a47r",
+      99
+     ],
+     [
+      "IFSa",
+      98
+     ],
+     [
+      "a9-46v",
+      98
+     ],
+     [
+      "9p",
+      97
+     ],
+     [
+      "9-46d",
+      97
+     ]
+    ]
+   }
+  },
+  "TR_P": {
+   "description": "視床と後頭葉・側頭葉を結ぶ経路です。感覚情報処理に関与します。",
+   "regions": {
+    "L": [
+     [
+      "7PL",
+      100
+     ],
+     [
+      "V6",
+      99
+     ],
+     [
+      "7AL",
+      99
+     ],
+     [
+      "7Am",
+      99
+     ],
+     [
+      "DVT",
+      99
+     ],
+     [
+      "V6A",
+      98
+     ],
+     [
+      "VIP",
+      98
+     ],
+     [
+      "V3A",
+      97
+     ],
+     [
+      "POS2",
+      97
+     ],
+     [
+      "IPS1",
+      95
+     ]
+    ],
+    "R": [
+     [
+      "V3A",
+      100
+     ],
+     [
+      "7Am",
+      100
+     ],
+     [
+      "VIP",
+      99
+     ],
+     [
+      "7PL",
+      99
+     ],
+     [
+      "MIP",
+      98
+     ],
+     [
+      "7AL",
+      98
+     ],
+     [
+      "V6",
+      96
+     ],
+     [
+      "V3",
+      95
+     ],
+     [
+      "V6A",
+      91
+     ],
+     [
+      "5L",
+      91
+     ]
+    ]
+   }
+  },
+  "TR_S": {
+   "description": "視床と運動野・感覚野を結ぶ経路です。運動感覚情報の処理に関与します。",
+   "regions": {
+    "L": [
+     [
+      "SFL",
+      100
+     ],
+     [
+      "6ma",
+      100
+     ],
+     [
+      "4",
+      100
+     ],
+     [
+      "8BL",
+      99
+     ],
+     [
+      "SCEF",
+      99
+     ],
+     [
+      "6mp",
+      99
+     ],
+     [
+      "3a",
+      97
+     ],
+     [
+      "3b",
+      95
+     ],
+     [
+      "6d",
+      93
+     ],
+     [
+      "1",
+      93
+     ]
+    ],
+    "R": [
+     [
+      "8BL",
+      100
+     ],
+     [
+      "SFL",
+      100
+     ],
+     [
+      "6mp",
+      100
+     ],
+     [
+      "6ma",
+      100
+     ],
+     [
+      "4",
+      100
+     ],
+     [
+      "3a",
+      98
+     ],
+     [
+      "SCEF",
+      97
+     ],
+     [
+      "s6-8",
+      96
+     ],
+     [
+      "3b",
+      95
+     ],
+     [
+      "6d",
+      93
+     ]
+    ]
+   }
+  },
+  "CC": {
+   "description": "左右大脳半球を結ぶ最大の交連線維束です。"
+  },
+  "AC": {
+   "description": "左右の側頭葉と眼窩前頭皮質を結ぶ交連線維です。"
+  },
+  "CNII": {
+   "description": "網膜からの視覚情報を脳に伝える神経です。"
+  },
+  "CNIII": {
+   "description": "眼球運動や瞳孔反射を制御する神経です。"
+  },
+  "CNV": {
+   "description": "顔面の感覚と咀嚼筋を支配する神経です。"
+  },
+  "CNVII": {
+   "description": "顔面の表情筋を支配する神経です。"
+  },
+  "CNVIII": {
+   "description": "聴覚と平衡感覚を伝える神経です。"
+  },
+  "MCP": {
+   "description": "橋と小脳をつなぐ線維で、大脳皮質からの情報を小脳に伝えます。"
+  },
+  "CB": {
+   "description": "運動調節や認知機能に関与する小脳半球の線維です。"
+  },
+  "ICP": {
+   "description": "延髄と小脳を結ぶ経路です。感覚情報を小脳に伝えます。"
+  },
+  "SCP": {
+   "description": "小脳と中脳を結ぶ経路です。小脳からの出力を伝えます。"
+  },
+  "V": {
+   "description": "小脳の中央部分で、身体の平衡や眼球運動の制御に関与します。"
+  }
  }
 }
