@@ -47,6 +47,16 @@
     background:rgba(70,20,25,.95);border:1px solid #a44;border-radius:8px;
     padding:9px 14px;font-size:12px;color:#ffdede;max-width:70vw;line-height:1.6}
   #failmsg span{color:#e8b7b7}
+  #failmsg .retry{display:block;margin:8px auto 0;padding:5px 14px;font:inherit;color:#ffdede;
+    background:#7a2a33;border:1px solid #c66;border-radius:6px;cursor:pointer}
+  /* 解説。選んだ領域（DKT）の機能・臨床・ネットワーク・結合を一覧の下に出す。
+     一覧を押し出さないよう高さを絞り、溢れたぶんはここだけで流す */
+  #desc{display:none;flex:0 0 auto;max-height:30vh;overflow-y:auto;margin-top:8px;
+    padding:8px 8px 2px 0;border-top:1px solid #2b3550;font-size:12px;line-height:1.6;color:#c9d3ea}
+  #desc.on{display:block}
+  #desc h3{margin:0 0 4px;font-size:13px;color:#fff}
+  #desc dt{color:#8fa3cc;font-size:11px;margin-top:5px}
+  #desc dd{margin:0}
   #atlasMsg{display:none;font-size:11px;color:#8fa3cc;margin-top:6px}
   #atlasMsg.on{display:block}
   #atlas button.busy{opacity:.6}
@@ -416,6 +426,8 @@
     placeholder="名前で探す（例: V1, 44, 視覚）" aria-label="一覧から領域名を探す"><span
     id="findN"></span></div>
   <div id="tree"></div>
+  <!-- 選んだ領域の解説（notes.json）。DKT のときだけ出す -->
+  <div id="desc" aria-live="polite"></div>
 </div>
 
 <!-- セット登録。**いまの選択を名前を付けて覚え、押すと呼び戻す。**プレゼンで同じ
@@ -596,8 +608,22 @@ const IDX = { x:0, y:1, z:2 };
    重い画像とモデルの側は、URL に ?v=（中身のハッシュ）が付いているので
    普通にキャッシュさせてよい。 */
 const noCache = { cache: 'no-cache' };
-const meta = await (await fetch(`${ROOT}/slice_metadata.json`, noCache)).json();
-const labels = await (await fetch('labels.json', noCache)).json();
+/* 読めなかったときは進捗バーのまま黙って止めず、知らせて再読み込みを出す。
+   iPhone の Safari は回線が途切れると "Load failed" だけで落ちる */
+async function getJSON(url, opt){
+  try {
+    const res = await fetch(url, opt);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } catch (err) {
+    fail('データを読み込めませんでした', `${url}（${err.message}）`, true);
+    throw err;
+  }
+}
+const meta = await getJSON(`${ROOT}/slice_metadata.json`, noCache);
+const labels = await getJSON('labels.json', noCache);
+/* 解説（旧アトラスから移したもの。DKT の base 名で引く）。無くても動かす */
+const notes = await fetch('notes.json', noCache).then(r => r.ok ? r.json() : {}).catch(() => ({}));
 /* 一覧の並び（= 生成側の宣言順）。凡例をこの順に並べるために使う。押した順に
    並べると、同じものを選び直すたびに行が動いて追えない。 */
 const LABEL_ORDER = new Map(Object.keys(labels).map((k, i) => [k, i]));
@@ -688,6 +714,7 @@ function finishLoading(){
    （ここを自前でやると、検証済みの UV 計算が崩れる）。 */
 async function fetchBlob(url, key, what, track){
   const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const total = +res.headers.get('content-length') || 0;
   if (track) setProgress(key, 0, total, what);
   const reader = res.body.getReader();
@@ -702,7 +729,20 @@ async function fetchBlob(url, key, what, track){
 }
 
 const app = document.getElementById('app');
-const renderer = new THREE.WebGLRenderer({ antialias:true });
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ antialias:true });
+} catch (err) {
+  fail('この端末・ブラウザでは 3D 表示（WebGL）を使えませんでした',
+       '他のアプリを閉じてから再読み込みするか、別のブラウザで開いてください', true);
+  throw err;
+}
+/* メモリが足りなくなると、iOS はページを残したまま WebGL だけを奪う。
+   画面が固まったように見えるだけなので、知らせて再読み込みを出す */
+renderer.domElement.addEventListener('webglcontextlost', ev => {
+  ev.preventDefault();
+  fail('3D 表示が中断されました（端末のメモリ不足の可能性）', '再読み込みすると元に戻ります', true);
+});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
 renderer.setSize(innerWidth, innerHeight);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -782,7 +822,7 @@ const labCache = new Map();      // 面|アトラス -> { tex, promise }
 
 function loadTex(url, nearest, key, what, cols, rows){
   const track = !uiReady;              // 裏の先読みは進捗に混ぜない
-  return fetchBlob(`${ROOT}/${url}`, key, what, track).then(blob => new Promise(res => {
+  return fetchBlob(`${ROOT}/${url}`, key, what, track).then(blob => new Promise((res, rej) => {
     const u = URL.createObjectURL(blob);
     texLoader.load(u, t => {
       URL.revokeObjectURL(u);
@@ -794,7 +834,7 @@ function loadTex(url, nearest, key, what, cols, rows){
       t.repeat.set(1 / cols, 1 / rows);
       t.userData.src = url;              // どの画像を貼っているかを外から見るため
       res(t);
-    }, undefined, () => { URL.revokeObjectURL(u); res(null); });
+    }, undefined, () => { URL.revokeObjectURL(u); rej(new Error('画像を展開できません')); });
   }));
 }
 
@@ -815,7 +855,7 @@ function labelUrl(plane, atlas){
 }
 
 /* 画面に出す致命的な知らせ。無言で違う絵を出すよりよい。 */
-function fail(msg, hint){
+function fail(msg, hint, retry){
   console.error(msg, hint || '');
   let el = document.getElementById('failmsg');
   if (!el) {
@@ -823,8 +863,20 @@ function fail(msg, hint){
     el.id = 'failmsg';
     document.body.appendChild(el);
   }
-  el.innerHTML = `<b>${msg}</b>` + (hint ? `<br><span>${hint}</span>` : '');
+  el.innerHTML = `<b>${msg}</b>` + (hint ? `<br><span>${hint}</span>` : '')
+    + (retry ? '<button type="button" class="retry">再読み込み</button>' : '');
+  if (retry) el.querySelector('.retry').onclick = () => location.reload();
   el.style.display = 'block';
+}
+
+/* 断面画像を読めなかったとき。キャッシュから外して、次に使うときに読み直させる
+   （null を持ったままにすると、その断面は二度と出ない）。知らせるのは今見ている
+   ものだけ——裏の先読みの失敗で警告を出すと、見ている画面と食い違う */
+function texFailed(cache, key, entry, plane, atlas, err){
+  if (cache.get(key) === entry) cache.delete(key);
+  if (state.plane === plane && state.atlas === atlas)
+    fail('断面画像を読み込めませんでした', `通信が途切れた可能性があります（${err.message}）`, true);
+  return null;
 }
 
 /* 面とアトラスの組で、T1 とラベルのテクスチャを用意する。
@@ -835,7 +887,7 @@ function loadAtlas(plane, atlas = state.atlas){
   if (!t1) {
     t1 = { tex: null, promise: null };
     t1.promise = loadTex(A.t1, false, `${plane}-t1`, '読み込み中', A.cols, A.rows)
-                   .then(x => (t1.tex = x));
+                   .then(x => (t1.tex = x), err => texFailed(t1Cache, plane, t1, plane, atlas, err));
     t1Cache.set(plane, t1);
   }
   const lk = `${plane}|${atlas}`;
@@ -844,7 +896,8 @@ function loadAtlas(plane, atlas = state.atlas){
     const url = labelUrl(plane, atlas);
     lab = { tex: null, promise: null };
     lab.promise = url
-      ? loadTex(url, true, `${lk}-lab`, '読み込み中', A.cols, A.rows).then(x => (lab.tex = x))
+      ? loadTex(url, true, `${lk}-lab`, '読み込み中', A.cols, A.rows)
+          .then(x => (lab.tex = x), err => texFailed(labCache, lk, lab, plane, atlas, err))
       : Promise.resolve(null);
     labCache.set(lk, lab);
   }
@@ -1198,9 +1251,17 @@ async function ensureModel(atlas){
   const hit = models.get(atlas);
   if (hit) return hit;
   const url = atlas === 'dkt' ? MODEL : ATLASES[atlas].model;
-  const gltf = await new GLTFLoader().loadAsync(url, ev => {
-    if (ev.lengthComputable) setProgress(`model-${atlas}`, ev.loaded, ev.total, '読み込み中');
-  });
+  let gltf;
+  try {
+    gltf = await new GLTFLoader().loadAsync(url, ev => {
+      if (ev.lengthComputable) setProgress(`model-${atlas}`, ev.loaded, ev.total, '読み込み中');
+    });
+  } catch (err) {
+    /* 7MB 前後を一度に受けるので、モバイル回線では途中で切れることがある */
+    fail('3D モデルを読み込めませんでした',
+         `通信が途切れた可能性があります（${(err && err.message) || err}）`, true);
+    throw err;
+  }
   const m = { root: gltf.scene, meshByName: new Map(), mats: [] };
   const tr = !!(ATLASES[atlas] && ATLASES[atlas].tracts);
   m.root.traverse(o=>{
@@ -1835,6 +1896,33 @@ function syncSelUI(){
   clearBtn.classList.toggle('on', sel.size > 0);
   const n = selGroups().length;
   clearBtn.textContent = n > 1 ? `選択を解除 (${n})` : '選択を解除';
+  renderNotes();
+}
+
+/* 解説の欄。最後に選んだ領域（selected）について、notes.json の内容を出す。
+   notes.json は DKT の base 名（左右をまとめた名前）で引くので、DKT 以外の
+   アトラスでは出さない。中身は文章なのでそのまま HTML に入れず必ずエスケープする。
+   **関数宣言にしておく**——syncSelUI から呼ばれ、初期化の順に縛られないように */
+function renderNotes(){
+  const el = document.getElementById('desc');
+  if (!el) return;
+  const L = selected && labels[selected];
+  const n = L && L.atlas === 'dkt' && notes[L.base];
+  if (!n) { el.classList.remove('on'); el.innerHTML = ''; return; }
+  const esc = x => String(x).replace(/[&<>"]/g, c =>
+    ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+  const nameOf = b => {
+    for (const v of Object.values(labels))
+      if (v.atlas === 'dkt' && v.base === b) return v.ja_short || v.ja || b;
+    return b;
+  };
+  const row = (k, v) => v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : '';
+  const conn = (n.connections || []).map(nameOf).join('、');
+  el.innerHTML = `<h3>${esc(L.ja_short || L.ja || L.base)}</h3><dl>`
+    + row('機能', n.function) + row('臨床', n.clinical)
+    + row('ネットワーク', n.network) + row('主な結合', conn) + '</dl>';
+  el.classList.add('on');
+  el.scrollTop = 0;
 }
 
 /* 一覧から選ぶ。足したときだけ代表スライスへ飛ぶ。外したときに飛ぶと、
@@ -2065,8 +2153,16 @@ async function setAtlas(a){
   apply();
 
   if (!models.has(a)) { atlasMsg.textContent = 'モデルを読み込み中…'; atlasMsg.classList.add('on'); }
-  await ensureModel(a);
-  if (ATLASES[a].backdrop) await ensureModel(ATLASES[a].backdrop);
+  try {
+    await ensureModel(a);
+    if (ATLASES[a].backdrop) await ensureModel(ATLASES[a].backdrop);
+  } catch (err) {
+    /* 知らせは ensureModel が出す。ボタンを押せないまま残さない */
+    atlasMsg.classList.remove('on');
+    btns.forEach(x => x.classList.remove('busy'));
+    switching = false;
+    return;
+  }
   useModel(a);
   setBackdrop(ATLASES[a].backdrop || null);
   applyMode();                      // 断面の可否はアトラスによって変わる
@@ -2074,9 +2170,34 @@ async function setAtlas(a){
      前に出していたものが残ったままにならないようにする。 */
   applyFocus();
   mats.forEach(m => { m.clippingPlanes = state.clip ? [clip] : []; m.needsUpdate = true; });
+  releaseUnused();
   atlasMsg.classList.remove('on');
   btns.forEach(x => x.classList.remove('busy'));
   switching = false;
+  renderNotes();
+}
+
+/* 使っていないアトラスの断面画像とモデルを手放す。
+   断面画像は 1 枚 4096×4096 で、GPU に載ると 1 枚およそ 64MB になる。
+   アトラスを行き来するたびに溜まると、iPhone ではメモリが尽きて WebGL ごと
+   落ちる。T1 は全アトラス共通なので残す。戻ってきたら読み直す（画像は
+   ブラウザのキャッシュに残るので通信はほぼ起きない）。 */
+function releaseUnused(){
+  const keepModels = new Set([state.atlas, ATLASES[state.atlas].backdrop].filter(Boolean));
+  for (const [k, e] of labCache) {
+    if (k.split('|')[1] === state.atlas) continue;
+    if (e.tex && labMat.map === e.tex) continue;        // まだ画面に貼ってある
+    if (e.tex) e.tex.dispose();
+    else e.promise.then(t => t && t.dispose());         // 読み込み中のものは届いてから
+    labCache.delete(k);
+  }
+  for (const [a, m] of models) {
+    if (keepModels.has(a)) continue;
+    scene.remove(m.root);
+    m.root.traverse(o => { if (o.geometry) o.geometry.dispose(); });
+    for (const x of m.mats) x.dispose();
+    models.delete(a);
+  }
 }
 
 document.querySelectorAll('#atlas button').forEach(b => {
